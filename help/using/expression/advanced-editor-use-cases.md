@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Utilisation de l’éditeur d’expression avancé
 description: Découvrir comment créer des expressions avancées
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '555'
 ht-degree: 100%
 ---
 # Exemples d’expressions avancées
@@ -63,7 +64,7 @@ Tout d’abord, il s’agit de cibler les clients qui ont accédé à la boutiqu
 
 **Cette expression recherche tous les événements relatifs à cette personne spécifiés au cours des 7 derniers jours :**
 
-Ensuite, il faut sélectionner tous les événements addtocart qui n’ont pas été transformés en completePurchase.
+Elle sélectionne ensuite tous les événements addtocart qui n’ont pas été suivis d’un événement completePurchase.
 
 >[!NOTE]
 >
@@ -97,7 +98,7 @@ Cette expression renvoie une valeur booléenne.
 
 `#{Inventory.fieldgroup3.quantity} > 0`
 
-* Les valeurs nécessaires sont spécifiées à droite. Ici, nous devons récupérer l’emplacement du magasin, qui est mappé à partir de l’emplacement de l’événement « ArriveLumaStudio » :
+* Les valeurs nécessaires sont indiquées à droite. Ici, nous devons récupérer l’emplacement du magasin, qui est mis en correspondance avec celui de l’événement « ArriveLumaStudio » :
 
 `#{ArriveLumaStudio._acpevangelists1.location.location}`
 
@@ -121,7 +122,7 @@ De là, vous pouvez ajouter un autre chemin dans votre parcours pour les cas où
 
 **Dans des conditions**
 
-Cette condition récupère uniquement les événements de géorepérage déclenchés dans &quot;Arlington&quot; :
+Cette condition récupère uniquement les événements de géorepérage déclenchés à « Arlington » :
 
 ```json
         @{GeofenceEntry
@@ -131,7 +132,7 @@ Cette condition récupère uniquement les événements de géorepérage déclenc
                     .name} == "Arlington"
 ```
 
-Explication : il s’agit d’une comparaison de chaînes stricte (sensible à la casse), équivalente à une requête en mode simple qui utilise l’opérateur `equal to` avec `Is sensitive` coché.
+Explication : il s’agit d’une comparaison de chaînes stricte (respect de la casse), équivalente à une requête en mode simple qui utilise l’opérateur `equal to` avec `Is sensitive` coché.
 
 La même requête avec `Is sensitive` non coché génère l’expression suivante en mode avancé :
 

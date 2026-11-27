@@ -2,6 +2,7 @@
 product: adobe campaign
 title: À propos des rapports de parcours
 description: Découvrez comment créer des rapports de parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '890'
+source-wordcount: '891'
 ht-degree: 100%
 ---
 # À propos des rapports de parcours {#concept_rfj_wpt_52b}
@@ -80,14 +81,14 @@ Ces onglets vous donnent accès aux éléments suivants :
 
 ## Modèle de synthèse du parcours {#ootb-template}
 
-Les rapports sont répartis en deux catégories : un modèle d’usine et des rapports personnalisés.
+Les rapports sont répartis en deux catégories : un modèle prédéfini et des rapports personnalisés.
 Le modèle d’usine, **[!UICONTROL Synthèse du parcours]**, donne une vue précise des données de suivi les plus importantes.
 
 ![](../assets/dynamic_report_journey_8.png)
 
 Chaque tableau est représenté par des nombres et des graphiques de synthèse. Vous pouvez modifier le mode d&#39;affichage des détails dans leurs paramètres de visualisation respectifs.
 
-Les IPC suivants sont disponibles en haut du rapport :
+Les KPI suivants sont disponibles en haut du rapport :
 
 * **[!UICONTROL Parcours - Entrés]** : nombre total d’individus ayant atteint l’événement d’entrée du parcours.
 * **[!UICONTROL Parcours - Taux d’achèvement]** : nombre total d’individus ayant atteint la fin du parcours (ou dans le cas d’un individu ne correspondant à aucune condition) par rapport au nombre total d’individus entrés dans le parcours.

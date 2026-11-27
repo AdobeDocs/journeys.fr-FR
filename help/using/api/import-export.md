@@ -6,9 +6,10 @@ products: journeys
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Hérité" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1162'
+source-wordcount: '1163'
 ht-degree: 100%
 ---
 
@@ -39,7 +40,7 @@ Il est recommandé de suivre les étapes suivantes pour exporter et importer vos
    * Si le parcours exporté contient des **informations d’identification spécifiques**, vous devez les remplacer par celles correspondant au nouvel environnement.
    * Si le parcours exporté contient des **événements** qui pointent vers un **schéma XDM**, vous devez mettre à jour manuellement la référence à l’ID de schéma avec l’ID de schéma du nouvel environnement dans le nœud xdmEntity si les valeurs d’ID sont différentes. Cette mise à jour doit être effectuée pour chaque événement. [Plus d’informations ici](https://experienceleague.adobe.com/docs/journeys/using/events-journeys/experience-event-schema.html?lang=fr)
    * Si le parcours contient des actions push, e-mail et SMS, vous devrez peut-être mettre à jour le nom du modèle ou de l’application mobile si le nom figurant dans l’environnement cible est différent de celui de votre environnement de départ.
-1. Appelez l’API d’**import** avec vos paramètres d’environnement cible (orgID et sandboxName). Notez que vous pouvez appeler l’API d’import autant de fois que vous le souhaitez. L’UUID et le nom de chaque nœud contenu dans le parcours sont générés à chaque appel de l’API d’import.
+1. Appelez l’API d’**import** avec vos paramètres d’environnement cible (orgID et sandboxName). Notez que vous pouvez appeler l’API d’import autant de fois que vous le souhaitez. L’UUID et le nom de chaque objet contenu dans le parcours sont générés à chaque appel de l’API d’importation.
 1. Une fois le parcours importé, vous pouvez le publier dans l’application Journey Orchestration. Plus d’informations [ici](https://experienceleague.adobe.com/docs/journeys/using/building-journeys/publishing-the-journey.html?lang=fr)
 
 
@@ -105,9 +106,9 @@ La payload obtenue peut être utilisée pour importer la version du parcours dan
 * Le parcours doit être valide avant l’export.
 
 * Les informations d’identification ne sont pas exportées et un espace réservé (par exemple INSERT_SECRET_HERE) est inséré dans la payload de la réponse.
-Après l’appel d’export , vous devez insérer manuellement les nouvelles informations d’identification (correspondant à l’environnement cible) avant d’importer la payload dans l’environnement cible.
+Après l’appel d’exportation, vous devez renseigner manuellement les nouvelles informations d’identification (correspondant à l’environnement cible) avant d’importer la payload dans l’environnement cible.
 
-* Les objets suivants sont exportés, mais ils ne seront jamais importés dans l’environnement cible. Il s’agit de ressources système gérées automatiquement par le Journey Orchestration. Vous n’avez pas besoin de remplacer « INSERT_SECRET_HERE ».
+* Les objets suivants sont exportés, mais ils ne seront jamais importés dans l’environnement cible. Il s’agit de ressources système gérées automatiquement par Journey Orchestration. Vous n’avez pas besoin de remplacer « INSERT_SECRET_HERE ».
   * **DataProviders** : « Fournisseur de données Adobe Campaign Standard » (acsDataProvider) et « Experience Platform » (acppsDataProvider)
   * **Groupes de champs** (dataEntities) : « ProfileFieldGroup » (acppsDataPack)
 

@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
-title: À propos des schémas ExperienceEvent pour les événements Journey Orchestration
-description: En savoir plus sur les schémas ExperienceEvent pour les événements Journey Orchestration
+title: À propos des schémas ExperienceEvent pour les événements d’orchestration de parcours
+description: En savoir plus sur les schémas ExperienceEvent pour les événements d’orchestration de parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '786'
+source-wordcount: '787'
 ht-degree: 100%
 ---
 # À propos des schémas ExperienceEvent pour les événements [!DNL Journey Orchestration]
@@ -55,17 +56,17 @@ Tout schéma XDM utilisé pour les événements [!DNL Journey Orchestration] doi
 
   ![](../assets/schema3.png)
 
-* Vous devez déclarer un champ d’identité pour identifier le thème de l’événement. Si aucune identité n’est spécifiée, un mappage d’identités peut être utilisé. Cela n’est pas recommandé.
+* Déclarez un champ d’identité pour identifier le sujet de l’événement. Si aucune identité n’est spécifiée, un mappage d’identité peut être utilisé. Cela n’est pas recommandé.
 
   ![](../assets/schema4.png)
 
-* Pour que ces données soient disponibles pour une recherche ultérieure dans un parcours, marquez le schéma et le jeu de données du profil.
+* Si vous souhaitez que ces données soient disponibles pour une recherche ultérieure dans un parcours, marquez le schéma et le jeu de données pour ce profil.
 
   ![](../assets/schema5.png)
 
   ![](../assets/schema6.png)
 
-* N’hésitez pas à inclure des champs de données pour capturer toutes les autres données contextuelles à inclure à l’événement, telles que des informations sur la personne, l’appareil à partir duquel l’événement a été généré, l’emplacement ou toute autre circonstance significative liée à l’événement.
+* N’hésitez pas à ajouter des champs de données pour recueillir toute autre donnée contextuelle à inclure dans l’événement, comme des informations sur la personne, l’appareil à partir duquel l’événement a été généré, l’emplacement ou toute autre circonstance pertinente liée à l’événement.
 
   ![](../assets/schema7.png)
 
@@ -73,11 +74,11 @@ Tout schéma XDM utilisé pour les événements [!DNL Journey Orchestration] doi
 
 ## Utilisation des relations de schéma{#leverage_schema_relationships}
 
-Adobe Experience Platform vous permet de définir des relations entre les schémas afin d&#39;utiliser un jeu de données comme table de choix pour un autre.
+Adobe Experience Platform vous permet de définir des relations entre les schémas afin d’utiliser un jeu de données comme table de recherche pour un autre.
 
 Supposons que votre modèle de données de marque dispose d&#39;un schéma qui capture les achats. Vous possédez également un schéma pour le catalogue de produits. Vous pouvez capturer l&#39;identifiant de produit dans le schéma d&#39;achat et utiliser une relation pour rechercher des détails de produit plus complets dans le catalogue de produits. Vous pouvez ainsi créer un segment pour tous les clients qui ont acheté un ordinateur portable, par exemple, sans avoir à répertorier explicitement tous les identifiants d&#39;ordinateur portable ou à capturer tous les détails de produit dans les systèmes transactionnels.
 
-Pour définir une relation, vous devez disposer d&#39;un champ dédié dans le schéma source, dans ce cas le champ d&#39;identifiant de produit dans le schéma d&#39;achat. Ce champ doit référencer le champ Identifiant du produit dans le schéma de destination. Les tables source et de destination doivent être activées pour les profils et le champ commun du schéma de destination doit être défini comme identité principale.
+Pour définir une relation, vous devez disposer d&#39;un champ dédié dans le schéma source, dans ce cas le champ d&#39;identifiant de produit dans le schéma d&#39;achat. Ce champ doit faire référence au champ d’identifiant de produit du schéma de destination. Les tables source et de destination doivent être activées pour les profils et le champ commun du schéma de destination doit être défini comme identité principale.
 
 Voici le schéma de catalogue de produits activé pour le profil avec l&#39;identifiant de produit défini comme identité principale.
 
@@ -101,21 +102,21 @@ Dans Journey Orchestration, vous pouvez ensuite exploiter tous les champs des t
 
 Les champs de schéma liés sont disponibles dans la configuration d&#39;événements unitaires :
 
-* lorsque vous parcourez les champs de schéma d&#39;événement dans l&#39;écran de configuration des événements ;
+* lorsque vous parcourez les champs du schéma d’événement dans l’écran de configuration de l’événement.
 * lors de la définition d&#39;une condition pour les événements générés par le système.
 
 ![](../assets/schema11.png)
 
 Les champs liés ne sont pas disponibles :
 
-* dans la formule de clé d&#39;événement ;
+* dans la formule de clé d’événement.
 * dans la condition d&#39;identifiant d&#39;événement (événements basés sur des règles).
 
 Pour savoir comment configurer un événement unitaire, consultez cette [page](../event/about-creating.md).
 
 ### Conditions de parcours utilisant le contexte d&#39;événement{#journey_conditions_using_event_context}
 
-Vous pouvez utiliser les données d&#39;une table de choix liée à un événement utilisé dans un parcours pour la création de conditions (éditeur d&#39;expression).
+Vous pouvez utiliser les données d’une table de recherche liée à un événement utilisé dans un parcours pour la création de conditions (éditeur d’expression).
 
 Ajoutez une condition dans un parcours, modifiez l&#39;expression et développez le nœud d&#39;événement dans l&#39;éditeur d&#39;expression.
 

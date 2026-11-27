@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Propriétés du parcours
 description: En savoir plus sur les propriétés d’un parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '642'
+source-wordcount: '643'
 ht-degree: 100%
 ---
 # Attributs de propriétés du parcours {#journey-properties}
@@ -38,7 +39,7 @@ Dans l’éditeur d’expression avancé, vous trouverez la catégorie **Propri�
 
 >[!NOTE]
 >
->Les attributs de propriétés du parcours sont également disponibles dans l’éditeur d’expression simple. Consultez cette [section](../building-journeys/condition-activity.md#about_condition).
+>Les attributs des propriétés du parcours sont également disponibles dans l’éditeur d’expression simple. Consultez cette [section](../building-journeys/condition-activity.md#about_condition).
 
 ![](../assets/journey-properties.png)
 
@@ -69,7 +70,7 @@ Voici quelques exemples d’utilisation :
 | | journeyVersionDescription | Description de la version du parcours | |
 | | journeyVersion | Version de parcours | |
 | Instance de parcours | instanceUID | Identifiant d’instance de parcours | Identifiant de l’instance |
-| | externalKey | Clé externe | Identifiant individuel déclenchant le parcours |
+| | externalKey | Clé externe | Identifiant de l’individu déclenchant le parcours |
 | | organizationId | Identifiant de l’organisation | Organisation de la marque |
 | | sandboxName | Nom du sandbox | Nom du sandbox |
 | Identité | profileId | Identifiant d’identité du profil | Identifiant du profil dans le parcours |
@@ -81,7 +82,7 @@ Voici quelques exemples d’utilisation :
 | Erreurs | lastNodeUIDInError | Dernier identifiant de nœud en erreur | Identifiant de la dernière activité (nœud) en erreur |
 | | lastNodeNameInError | Nom du dernier nœud en erreur | Nom de la dernière activité (nœud) en erreur |
 | | lastNodeTypeInError | Dernier type de nœud en erreur | Type d’erreur de la dernière activité (nœud) en erreur. Types possibles :<ul><li>Événements : Événements, Réactions, QS (exemple : qualification de segment)</li><li>Contrôle de flux : Fin, Condition, Attente</li><li>Actions : Actions ACS, Saut, Action personnalisée</li></ul> |
-| | lastErrorCode | Dernier code d’erreur | Code d’erreur de la dernière activité (nœud) en erreur. Erreurs possibles : <ul><li>Codes d’erreur HTTP</li><li>limité</li><li>timedOut</li><li>erreur (exemple : par défaut en cas d’erreur inattendue. Ne devrait pas/extrêmement rarement se produire)</li></ul> |
+| | lastErrorCode | Dernier code d’erreur | Code d’erreur de la dernière activité (nœud) en erreur. Erreurs possibles : <ul><li>Codes d’erreur HTTP</li><li>limité</li><li>timedOut</li><li>erreur (exemple : par défaut en cas d’erreur inattendue. Ne devrait pas se produire ou extrêmement rarement)</li></ul> |
 | | lastExecutedActionErrorCode | Code d’erreur de la dernière action exécutée | Code d’erreur de la dernière action en erreur |
 | | lastDataFetchErrorCode | Code d’erreur de la dernière récupération de données | Code d’erreur de la dernière récupération de données à partir des sources de données |
 | Heure | lastActionExecutionElapsedTime | Temps écoulé avant l’exécution de la dernière action | Temps passé à exécuter la dernière action |

@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Gestion des fuseaux horaires
 description: En savoir plus sur la gestion des fuseaux horaires
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: c0e67849-caa0-4045-94ed-38e483054e1d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '335'
+source-wordcount: '336'
 ht-degree: 100%
 ---
 # Gestion des fuseaux horaires {#timezone_management}
@@ -41,7 +42,7 @@ Vous pouvez sélectionner un fuseau horaire ou choisir d’utiliser celui défin
 
 ## Définition d&#39;un fuseau horaire fixe {#fixed-timezone}
 
-Le fuseau horaire peut également être fixe. Effacez le fuseau horaire prédéfini et sélectionnez-en un dans la liste déroulante. Si vous utilisez un fuseau horaire fixe, il sera identique pour tous les individus qui participent au parcours.
+Le fuseau horaire peut également être fixe. Effacez le fuseau horaire prédéfini et sélectionnez-en un dans la liste déroulante. Si vous utilisez un fuseau horaire fixe, il sera identique pour tous les individus entrant dans le parcours.
 
 Pour cela, dans **[!UICONTROL Propriétés]**, sélectionnez un fuseau horaire.
 
@@ -57,4 +58,4 @@ Si un fuseau horaire a été défini pour un profil, il est récupéré et utili
 
 ## Utilisation des fuseaux horaires dans les expressions {#timezone-in-expressions}
 
-Les dates de début et de fin d’un parcours ne peuvent pas être liées à un fuseau horaire spécifique. Elles sont automatiquement associées à celui de l&#39;instance.
+Les dates de début et de fin d’un parcours ne peuvent pas être liées à un fuseau horaire spécifique. Elles sont automatiquement associées au fuseau horaire de l’instance.

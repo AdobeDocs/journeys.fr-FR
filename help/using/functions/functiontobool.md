@@ -2,6 +2,7 @@
 product: adobe campaign
 title: toBool
 description: En savoir plus sur la fonction toBool
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,17 +19,17 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '75'
+source-wordcount: '76'
 ht-degree: 100%
 ---
 # toBool {#toBool}
 
 Convertit une valeur d’argument en valeur booléenne, selon son type.
 
-* À partir d’une chaîne : la fonction tente de convertir la valeur de chaîne en valeur booléenne. Renvoie true si la valeur de chaîne est « true », sinon renvoie false.
-* À partir d’une valeur numérique : renvoie true si la valeur numérique n’est pas égale à 0, sinon renvoie false.
+* À partir d’une chaîne : la fonction tente de convertir la valeur de chaîne en valeur booléenne. Renvoie vrai si la valeur de chaîne est « true », sinon renvoie faux.
+* À partir d’une valeur numérique : renvoie vrai si la valeur numérique n’est pas égale à 0, sinon renvoie faux.
 
 ## Catégorie
 

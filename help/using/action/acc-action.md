@@ -2,6 +2,7 @@
 product: adobe campaign
 title: À propos de l’intégration de Campaign v7/v8
 description: En savoir plus sur l’intégration de Campaign v7/v8
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '507'
 ht-degree: 100%
 ---
 # Utilisation d’Adobe Campaign v7/v8 {#integrating-with-adobe-campaign-classic}
@@ -56,7 +57,7 @@ Pour chaque action configurée, une activité d’action est disponible dans la 
 
 ## Conditions préalables
 
-Dans Campaign, vous devez créer et publier un message transactionnel et son événement associé. Reportez-vous à la [documentation d’Adobe Campaign ](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/introduction/about-transactional-messaging.html?lang=fr#transactional-messaging).
+Dans Adobe Campaign, vous devez créer et publier un message transactionnel et l’événement qui lui est associé. Reportez-vous à la [documentation d’Adobe Campaign ](https://experienceleague.adobe.com/docs/campaign-classic/using/transactional-messaging/introduction/about-transactional-messaging.html?lang=fr#transactional-messaging).
 
 Vous pouvez créer la payload JSON correspondant à chaque message selon le modèle ci-dessous. Il vous faudra ensuite coller cette payload lors de la configuration de l’action dans Journey Orchestration (voir ci-dessous)
 
@@ -84,7 +85,7 @@ Dans Journey Orchestration, vous devez configurer une action par message transa
 1. Créez une action. Reportez-vous à cette [section](../action/action.md).
 1. Saisissez un nom et une description.
 1. Dans le champ **Type d’action**, sélectionnez **Adobe Campaign Classic**.
-1. Cliquez dans le champ **Payload** et collez un exemple de payload JSON correspondant au message Campaign Contactez Adobe pour obtenir cette payload.
+1. Cliquez dans le champ **Payload** et collez un exemple de payload JSON correspondant au message Campaign Contactez Adobe pour obtenir ce payload.
 1. Ajustez les différents champs de sorte qu’ils soient statiques ou variables selon que vous souhaitez les mapper ou non sur la zone de travail des parcours. Certains champs, tels que les paramètres de canal pour l’adresse e-mail et les champs de personnalisation (ctx), doivent probablement être définis comme des variables pour le mapping dans le contexte du parcours.
 1. Cliquez sur **Enregistrer**.
 

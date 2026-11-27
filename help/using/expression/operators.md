@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Opérateurs
 description: En savoir plus sur les opérateurs dans les expressions avancées
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '514'
+source-wordcount: '515'
 ht-degree: 100%
 ---
 # Opérateurs {#concept_wd5_pj5_dgb}
@@ -351,7 +352,7 @@ Les deux expressions doivent être numériques (nombres entiers ou décimaux).
 
 Le résultat est également numérique.
 
-&lt;expression2> ne doit pas être égale à 0 (renvoie 0).
+&lt;expression2> ne doit pas être égal à 0 (renvoie 0).
 
 Exemple :
 
@@ -487,7 +488,7 @@ Exemple :
 <expression> + <duration>
 ```
 
-Permet d’ajouter une durée à une valeur dateTimeOnly ou à une durée.
+Permet d’ajouter une durée à une valeur dateTime, dateTimeOnly ou à une autre durée.
 
 Exemple :
 

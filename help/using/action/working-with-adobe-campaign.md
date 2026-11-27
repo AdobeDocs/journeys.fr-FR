@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Utilisation d’Adobe Campaign
 description: En savoir plus sur les actions Adobe Campaign
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '377'
+source-wordcount: '378'
 ht-degree: 100%
 ---
 # Utilisation d’Adobe Campaign Standard {#using_adobe_campaign_standard}
@@ -38,7 +39,7 @@ Vous pouvez envoyer des e-mails, des notifications push et des SMS à l’aide d
 
 [!DNL Journey Orchestration] est fourni avec une action d’usine qui permet de se connecter à Adobe Campaign Standard.
 
-Le message transactionnel Campaign Standard et son événement associé doivent être publiés pour être utilisés dans Journey Orchestration. Si l’événement est publié mais que le message ne l’est pas, il ne sera pas visible dans l’interface de Journey Orchestration. Si le message est publié mais que son événement associé ne l’est pas, il sera visible dans l’interface de Journey Orchestration, mais il ne sera pas utilisable.
+Le message transactionnel Campaign Standard et son événement associé doivent être publiés pour être utilisés dans l’orchestration de parcours. Si l’événement est publié mais que le message ne l’est pas, il ne sera pas visible dans l’interface d’orchestration de parcours. Si le message est publié mais que son événement associé ne l’est pas, il sera visible dans l’interface d’orchestration de parcours, mais il ne sera pas utilisable.
 
 >[!NOTE]
 >
@@ -62,7 +63,7 @@ La procédure de configuration est la suivante :
    >
    >L’hôte est « .campaign.adobe.com », « .campaign-sandbox.adobe.com », « .campaign-demo.adobe.com », « .ats.adobe.com » ou « .adls.adobe.com ».
    >
-   >L’URL commence par https.
+   >L’URL commence par https,
    >
    >L’organisation associée à cette instance d’Adobe Campaign Standard est identique à l’organisation de Journey Orchestration.
 

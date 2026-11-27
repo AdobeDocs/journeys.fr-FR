@@ -5,13 +5,12 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 07d25f8e-0065-4410-9895-ffa15d6447bb
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="Hérité" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1341'
+source-wordcount: '1342'
 ht-degree: 100%
-
 ---
-
 # Exemples de requêtes{#query-examples}
 
 
@@ -27,9 +26,9 @@ Cette section répertorie plusieurs exemples couramment utilisés pour interroge
 
 Assurez-vous que les champs utilisés dans vos requêtes ont des valeurs associées dans le schéma correspondant.
 
-## Cas d’utilisation des jeux de données de tracking {#tracking-datasets}
+## Cas d’utilisation des jeux de données de suivi {#tracking-datasets}
 
-Voici la liste des jeux de données de tracking et les cas d’utilisation associés :
+Voici la liste des jeux de données de suivi et les cas d’utilisation associés :
 
 **Jeu de données d’événement d’expérience de tracking e-mail** (cjm_email_tracking_experience_event_dataset)
 
@@ -103,9 +102,9 @@ limit 100;
 
 **Jeu de données d’événement d’expérience de tracking de notifications push** (cjm_push_tracking_experience_event_dataset)
 
-Jeu de données pour l’ingestion d’événements d’expérience de tracking mobile pour les notifications push et les canaux in-app à partir de Journey Optimizer.
+Jeu de données pour l’ingestion d’événements d’expérience de suivi de mobile pour les notifications push et les canaux in-app à partir de Journey Optimizer.
 
-Le schéma associé est celui d’événement d’expérience de tracking de notifications push sur CJM.
+Le schéma associé est celui d’événement d’expérience de suivi de notifications push sur CJM.
 
 _Cas dʼutilisation de reporting_
 
@@ -253,7 +252,7 @@ _experience.journeyOrchestration.stepEvents.journeyVersionID = '67b14482-143e-4f
 _experience.journeyOrchestration.stepEvents.profileID = 'saurgarg@adobe.com'
 ```
 
-La requête renvoie la liste de tous les messages ainsi que leur nombre appelés pour le profil sélectionné.
+La requête renvoie la liste de tous les messages ainsi que le nombre de fois où ils ont été appelés pour le profil sélectionné.
 
 **Rechercher tous les messages reçus par un profil au cours des 30 derniers jours**
 
@@ -279,7 +278,7 @@ timestamp > (now() - interval '30' day)
 GROUP BY _experience.journeyOrchestration.stepEvents.nodeName
 ```
 
-La requête renvoie la liste de tous les messages ainsi que leur nombre appelés pour le profil sélectionné.
+La requête renvoie la liste de tous les messages ainsi que le nombre de fois où ils ont été appelés pour le profil sélectionné.
 
 **Rechercher tous les parcours qu’un profil a rejoint au cours des 30 derniers jours**
 
@@ -405,7 +404,7 @@ _experience.journeyOrchestration.journey.versionID = '180ad071-d42d-42bb-8724-2a
 _experience.journeyOrchestration.serviceEvents.segmentExportJob.eventCode = 'ERROR_INSTANCE_BAD_NAMESPACE'
 ```
 
-La requête renvoie tous les identifiants de profil qui ont été ignorés par le parcours, car ils contenaient un espace de noms non valide ou aucune identité pour cet espace de noms.
+La requête renvoie tous les identifiants de profil qui ont été ignorés par le parcours, car ils avaient un espace de noms non valide ou aucune identité pour cet espace de noms.
 
 **Nombre de profils qui ont été ignorés par le parcours en raison de l&#39;absence de mappage d&#39;identité**
 
@@ -427,7 +426,7 @@ _experience.journeyOrchestration.journey.versionID = '180ad071-d42d-42bb-8724-2a
 _experience.journeyOrchestration.serviceEvents.segmentExportJob.eventCode = 'ERROR_INSTANCE_NO_IDENTITY_MAP'
 ```
 
-La requête renvoie tous les identifiants de profil qui ont été ignorés par le parcours, car la carte d&#39;identité était manquante.
+La requête renvoie tous les identifiants de profil qui ont été ignorés par le parcours, car le mappage d’identité était manquant.
 
 **Nombre de profils qui ont été ignorés par le parcours, car celui-ci se trouvait dans le nœud de test et que le profil n&#39;était pas un profil de test**
 
@@ -506,7 +505,7 @@ Nous pouvons également détecter des problèmes tels que :
 * tâches d’export pouvant être bloquées (dans le cas d’une version de parcours donnée, aucun événement n’est associé à la fin de la tâche d’export)
 * problèmes secondaires, si nous avons reçu un événement de fin de tâche d&#39;exportation, mais pas de fin de traitement secondaire
 
-IMPORTANT : si aucun événement n&#39;est renvoyé par cette requête, cela peut être dû à l&#39;une des raisons suivantes :
+IMPORTANT : si aucun événement n’est renvoyé par cette requête, cela peut être dû à l’une des raisons suivantes :
 
 * la version du parcours n&#39;a pas atteint le planning
 * si la version de parcours est censée déclencher la tâche d’export en appelant l’orchestrateur, un problème est survenu dans le flux en amont : problème sur déploiement de parcours, événement métier ou problème avec le planificateur.
@@ -563,7 +562,7 @@ WHERE
 
 Si aucun enregistrement n&#39;est renvoyé, cela signifie que :
 
-* une erreur s’est produite lors de la création d’une tâche d’export ou rubrique
+* Une erreur s’est produite lors de la création de la rubrique ou de la tâche d’export
 * la tâche d’export est toujours en cours d’exécution
 
 **Obtention de mesures sur les profils exportés, y compris les abandons et les mesures de traitements d&#39;exportation pour chaque traitement d&#39;exportation**
@@ -883,7 +882,7 @@ GROUP BY DATE(timestamp)
 ORDER BY DATE(timestamp) desc
 ```
 
-La requête renvoie, pour la période définie, le nombre de parcours uniques qui se déclenchent chaque jour. Un seul parcours qui se déclenche plusieurs jours sera comptabilisé une fois par jour.
+La requête renvoie, pour la période définie, le nombre de parcours uniques qui se sont déclenchés chaque jour. Un seul parcours qui se déclenche plusieurs jours sera comptabilisé une fois par jour.
 
 ## Requêtes sur les instances du parcours {#journey-instances-queries}
 

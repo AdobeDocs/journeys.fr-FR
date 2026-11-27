@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Création d’un segment
 description: Découvrez comment utiliser un segment
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '196'
+source-wordcount: '197'
 ht-degree: 100%
 ---
 # Création d’un segment {#creating-a-segment}
@@ -40,7 +41,7 @@ Vous pouvez, au choix, créer un segment à l’aide du [service de segmentation
 
    ![](../assets/segment1.png)
 
-1. Cliquez sur **[!UICONTROL Ajouter]** pour définir un nouveau segment. L’écran de définition de segment vous permet de configurer tous les champs à paramétrer. La configuration est identique à celle du service de segmentation. Reportez-vous au [Guide de l’utilisateur du Créateur de segments](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html?lang=fr).
+1. Cliquez sur **[!UICONTROL Ajouter]** pour définir un nouveau segment. L’écran de définition de segment vous permet de configurer tous les champs requis pour définir votre segment. La configuration est identique à celle du service de segmentation. Reportez-vous au [Guide de l’utilisateur du Créateur de segments](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html?lang=fr).
 
    ![](../assets/segment2.png)
 

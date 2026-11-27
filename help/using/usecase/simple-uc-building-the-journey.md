@@ -1,18 +1,17 @@
 ---
 product: adobe campaign
 title: Créer le parcours - Simple
-description: Découvrez comment créer un cas d’utilisation simple de parcours
+description: Découvrez comment créer le parcours du cas d’utilisation simple
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 22bcd7f4-03ee-4e4c-b221-9f14aeadded6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '472'
+source-wordcount: '473'
 ht-degree: 100%
-
 ---
-
 # Création du parcours{#concept_eyw_mcy_w2b}
 
 
@@ -49,7 +48,7 @@ Pour plus d’informations sur la création d’un parcours, consultez [cette pa
 
    ![](../assets/journeyuc1_9.png)
 
-1. Ajoutons maintenant une condition pour vérifier que la personne est une femme. Placez une activité Condition dans le parcours.
+1. Ajoutons maintenant une condition pour vérifier que la personne est une femme. Glissez-déposez une activité Condition dans le parcours.
 
    ![](../assets/journeyuc1_10.png)
 

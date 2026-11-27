@@ -2,6 +2,7 @@
 product: adobe campaign
 title: replaceAll
 description: En savoir plus sur la fonction replaceAll
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '106'
 ht-degree: 100%
 ---
 # replaceAll {#replaceAll}
@@ -57,4 +58,4 @@ Renvoie une chaîne.
 
 Renvoie « Hexxo Worxd ».
 
-Comme le paramètre cible est un RegExp, selon la chaîne que vous souhaitez remplacer, vous devrez peut-être ajouter une séquence d’échappement à certains caractères. Reportez-vous à l’exemple de [cette page](../functions/functionreplace.md#example_2).
+Comme le paramètre cible est un RegExp, selon la chaîne que vous souhaitez remplacer, vous devrez peut-être échapper certains caractères. Reportez-vous à l’exemple de [cette page](../functions/functionreplace.md#example_2).

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Champs d'exécution d'action des événements journeyStep
 description: Champs d'exécution d'action des événements journeyStep
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 9af66037-63d7-41a8-86d1-b03c655dfb82
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '376'
 ht-degree: 100%
-
 ---
-
 # Champs d&#39;exécution d&#39;action des événements journeyStep {#sharing-execution-fields}
 
 
@@ -36,7 +35,7 @@ Type : chaîne
 
 ## actionName
 
-Nom de l’action Si aucun nom n’a été défini, stepName est exécuté.
+Nom de l’action. Si aucun nom n’a été défini, stepName sera utilisé.
 
 Type : chaîne
 
@@ -81,7 +80,7 @@ Type : chaîne
 Une temporisation peut se produire dans deux cas :
 
 * Lors de la première tentative d’exécution d’une action. Dans ce cas, l’exécution n’est pas terminée, il n’y a donc pas d’erreur associée.
-* Lors d’une nouvelle tentative : dans ce cas, le code actionExecOrigError/actionExecOrigErrorCode décrit l’erreur rencontrée lors de la tentative, et avant la nouvelle tentative.
+* Lors d’une nouvelle tentative : dans ce cas, actionExecOrigError/actionExecOrigErrorCode décrit l’erreur rencontrée lors de la tentative précédant la nouvelle tentative.
 
 Par exemple, un e-mail est envoyé et une erreur HTTP 500 est renvoyée lors de la première tentative. La récupération est de nouveau tentée, mais la durée des deux tentatives excède le délai d’expiration. L’exécution de l’action est ensuite balisée pour indiquer un dépassement de délai. La partie action se présente comme suit :
 

@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
-title: Création de rapports de parcours
+title: Créer vos rapports de parcours
 description: Découvrez comment créer des rapports de parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '960'
+source-wordcount: '961'
 ht-degree: 100%
 ---
 # Création de rapports de parcours {#concept_rfj_wpt_52b}
@@ -40,7 +41,7 @@ ht-degree: 100%
 >
 >Après la suppression d’un parcours, les rapports associés ne seront plus disponibles.
 
-Cette section explique comment créer ou utiliser des rapports d’usine. Combinez des panneaux, des composants et des visualisations pour mieux suivre le succès de vos parcours.
+Cette section explique comment créer ou utiliser des rapports prédéfinis. Combinez des panneaux, des composants et des visualisations pour mieux suivre le succès de vos parcours.
 
 Pour accéder aux rapports de vos parcours et effectuer le suivi du succès de vos diffusions :
 
@@ -78,7 +79,7 @@ Pour accéder aux rapports de vos parcours et effectuer le suivi du succès de v
 
 ### Ajout d’un panneau vierge {#adding-a-blank-panel}
 
-Pour commencer votre rapport, vous pouvez ajouter un ensemble de panneaux à un rapport d’usine ou personnalisé. Chaque panneau contient différents jeux de données et est composé de tableaux à structure libre et de visualisations.
+Pour commencer votre rapport, vous pouvez ajouter un ensemble de panneaux à un rapport prêt à l’emploi ou personnalisé. Chaque panneau contient différents jeux de données et est composé de tableaux à structure libre et de visualisations.
 
 Ce panneau vous permet de créer vos rapports selon vos besoins. Vous pouvez ajouter autant de panneaux que vous le souhaitez dans vos rapports afin de filtrer vos données selon différentes périodes.
 
@@ -132,7 +133,7 @@ Vous pouvez maintenant ajouter autant de composants que nécessaire et égalemen
 
 ## Ajouter des composants{#adding-components}
 
-Les composants vous permettent de personnaliser vos rapports grâce à différentes dimensions, valeurs métriques et périodes.
+Les composants vous permettent de personnaliser vos rapports grâce à différentes dimensions, métriques et périodes.
 
 1. Cliquez sur l’onglet **[!UICONTROL Composants]** pour accéder à la liste des composants.
 
@@ -143,7 +144,7 @@ Les composants vous permettent de personnaliser vos rapports grâce à différen
    Le tableau des composants se divise en trois parties :
 
    * **[!UICONTROL Dimensions]** : obtenez des détails issus du log de diffusion, tels que le navigateur du destinataire, son domaine, ou la réussite d’une diffusion.
-   * **[!UICONTROL Mesures]** : obtenez des détails sur le statut d&#39;un message. Par exemple, s’il a été délivré et si l’utilisateur l’a ouvert.
+   * **[!UICONTROL Mesures]** : obtenez des détails sur le statut d&#39;un message. Par exemple, si un message a été délivré et si l’utilisateur ou l’utilisatrice l’a ouvert.
    * **[!UICONTROL Heure]** : définissez une période pour votre tableau.
 
 1. Faites glisser des composants dans un panneau pour commencer à filtrer vos données.

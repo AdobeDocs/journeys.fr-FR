@@ -2,6 +2,7 @@
 product: adobe campaign
 title: À propos de l’éditeur d’expression avancé
 description: Découvrir comment créer des expressions avancées
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '618'
+source-wordcount: '619'
 ht-degree: 100%
 ---
 # À propos de l’éditeur d’expression avancé {#concept_uyj_trt_52b}
@@ -35,7 +36,7 @@ ht-degree: 100%
 
 
 Utilisez l’éditeur d’expression avancé pour créer des expressions avancées dans divers écrans de l’interface. Par exemple, vous pouvez créer des expressions lors de la configuration et de l’utilisation de parcours, ainsi que lors de la définition d’une condition de source de données.
-Il est également disponible chaque fois que vous devez définir des paramètres d’action qui nécessitent des manipulations de données spécifiques. Vous pouvez exploiter les données issues d’événements ou d’informations supplémentaires récupérées de la source de données. Dans un parcours, la liste des champs d’événements affichée est contextuelle et varie selon le ou les événements ajoutés dans le parcours.
+Il est également disponible chaque fois que vous devez définir des paramètres d’action qui nécessitent des manipulations de données spécifiques. Vous pouvez tirer parti des données provenant des événements ou des informations supplémentaires récupérées depuis la source de données. Dans un parcours, la liste des champs d’événement affichée dépend du contexte et varie selon les événements ajoutés au parcours.
 
 L’éditeur d’expression avancé propose un ensemble de fonctions et d’opérateurs intégrés qui vous permettent de manipuler des valeurs et de définir une expression qui répond spécifiquement à vos besoins. L’éditeur d’expression avancé vous permet également de définir les valeurs du paramètre de source de données externe et de manipuler les champs de mappage et les collections, telles que les événements d’expérience.
 
@@ -47,7 +48,7 @@ L’éditeur d’expression avancé peut être utilisé pour effectuer ce qui su
 
 * Créer des [conditions avancées](../building-journeys/condition-activity.md#about_condition) pour des sources de données et des informations d’événements.
 * Définir des [activités Attente](../building-journeys/wait-activity.md#custom) personnalisées.
-* Définir le mappage de paramètres d’actions.
+* Définir le mappage des paramètres d’action.
 
 Lorsque cela est possible, vous pouvez basculer entre les deux modes à l’aide du bouton **[!UICONTROL Mode avancé]**/**[!UICONTROL Mode simple]**. Le mode simple est décrit [ici](../building-journeys/condition-activity.md#about_condition).
 
@@ -55,7 +56,7 @@ Lorsque cela est possible, vous pouvez basculer entre les deux modes à l’aide
 >
 >Les conditions peuvent être définies dans l’éditeur d’expression simple ou l’éditeur d’expression avancé. Elles renvoient toujours un type booléen.
 >
->Les paramètres d’actions peuvent être définis en sélectionnant des champs ou à l’aide de l’éditeur d’expression avancé. Ils renvoient un type de données spécifique en fonction de leur expression.
+>Les paramètres d’action peuvent être définis en sélectionnant des champs ou à l’aide de l’éditeur d’expression avancé. Ils renvoient un type de données spécifique en fonction de leur expression.
 
 ## Accéder à l’éditeur d’expression avancé {#section_fdz_4nj_cjb}
 

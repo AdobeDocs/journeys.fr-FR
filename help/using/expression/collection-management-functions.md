@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Fonctions de gestion des collections
 description: En savoir plus sur les types de données dans les fonctions de gestion des collections
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '626'
+source-wordcount: '627'
 ht-degree: 98%
 ---
 # Fonctions de gestion des collections {#collection-management-functions}
@@ -77,7 +78,7 @@ La fonction **[!UICONTROL all]** permet de définir un filtre sur une collection
 <listExpression>.all(<condition>)
 ```
 
-Par exemple, parmi tous les personnes utilisant l’application, vous pouvez extraire celles qui utilisent IOS 13 (expression booléenne « app used == IOS 13 »). Le résultat de cette fonction est une liste filtrée contenant les éléments qui correspondent à l’expression booléenne (exemple : utilisateur 1 de l’application, utilisateur 34 de l’application, utilisateur 432 de l’application).
+Par exemple, parmi toutes les personnes utilisant l’application, vous pouvez extraire celles qui utilisent IOS 13 (expression booléenne « app used == IOS 13 »). Le résultat de cette fonction est une liste filtrée contenant les éléments qui correspondent à l’expression booléenne (exemple : utilisateur 1 de l’application, utilisateur 34 de l’application, utilisateur 432 de l’application).
 
 Dans une activité Condition de source de données, vous pouvez vérifier si le résultat de la fonction **[!UICONTROL all]** est nul ou non. Vous pouvez également combiner cette fonction **[!UICONTROL all]** à d’autres fonctions, telles que **[!UICONTROL count]**. Pour plus d’informations, voir [Activité Condition de source de données](../building-journeys/condition-activity.md#data_source_condition).
 
@@ -89,7 +90,7 @@ Nous voulons vérifier si un utilisateur ou une utilisatrice a installé une ver
 count(@{LobbyBeacon._experience.campaign.message.profile.pushNotificationTokens.all(currentEventField.application.version == "1.0").token}) > 0
 ```
 
-Le résultat est true.
+Le résultat est « vrai ».
 
 **Exemple 2 :**
 
@@ -99,7 +100,7 @@ Ici, nous utilisons la fonction **[!UICONTROL count]** pour vérifier s’il exi
 count(@{LobbyBeacon._experience.campaign.message.profile.pushNotificationTokens.all().token}) > 0
 ```
 
-Le résultat sera true.
+Le résultat sera « vrai ».
 
 <!--
 Alternatively, you can check if there is no token in the collection:
@@ -183,8 +184,8 @@ The result will be:
 >
 >**[!UICONTROL currentEventField]** n’est disponible que lors de la manipulation de collections d’événements et **currentDataPackField**
 >lors de la manipulation de collections de sources de données. Lors du traitement de collections avec les fonctions **[!UICONTROL all]**, **[!UICONTROL first]** et **[!UICONTROL last]**, nous
->les exécutons en boucle sur chaque élément de la collection. **[!UICONTROL currentEventField]** et **currentDataPackField**
->correspondent à l’élément exécuté en boucle.
+>les exécutons en boucle sur chaque élément de la collection, un par un. **[!UICONTROL currentEventField]** et **currentDataPackField**
+>correspondent à l’élément en cours d’itération.
 
 **Les fonctions « first(`<condition>`) » et « last(`<condition>`) »**
 

@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Configuration des sources de données
 description: Découvrez comment configurer la source de données pour un cas d’utilisation avancé de parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '533'
+source-wordcount: '534'
 ht-degree: 100%
 ---
 # Configuration des sources de données {#concept_vml_hdy_w2b}
@@ -34,7 +35,7 @@ ht-degree: 100%
 >_Cette documentation se rapporte aux anciens contenus de Journey Orchestration qui ont été remplacés par Journey Optimizer. Pour toute question concernant votre accès à Journey Orchestration ou Journey Optimizer, contactez votre équipe en charge des comptes._
 
 
-Dans notre cas d’utilisation, nous voulons utiliser des données de personnalisation pour nos messages. Nous devons aussi vérifier si la personne est un membre du programme de fidélité et si elle n’a pas été contactée au cours des dernières 24 heures. Ces informations sont stockées dans la base de données des profils clients en temps réel. Un **utilisateur technique** doit configurer la source de données Adobe Experience Platform pour récupérer ces champs.
+Dans notre cas d’utilisation, nous voulons utiliser des données de personnalisation pour nos messages. Nous devons aussi vérifier si la personne est un membre du programme de fidélité et si elle n’a pas été contactée au cours des dernières 24 heures. Ces informations sont stockées dans la base de données du profil client en temps réel. Un **utilisateur technique** doit configurer la source de données Adobe Experience Platform pour récupérer ces champs.
 
 Pour plus d’informations sur la configuration des sources de données, consultez [cette page](../datasource/about-data-sources.md).
 
@@ -71,7 +72,7 @@ Nous devons aussi vérifier si la personne a une réservation dans le système d
    >
    >Nous vous recommandons vivement d&#39;utiliser le protocole HTTPS pour des raisons de sécurité.
 
-1. Configurez l’authentification en fonction de la configuration du service externe : **[!UICONTROL Aucune authentification]**, **[!UICONTROL Simple]**, **[!UICONTROL Personnalisé]** ou **[!UICONTROL Clé API]**. Dans notre exemple, nous choisissons le type « Simple » et spécifions le nom d’utilisateur et le mot de passe pour l’appel d’API.
+1. Configurez l’authentification en fonction de la configuration du service externe : **[!UICONTROL Aucune authentification]**, **[!UICONTROL Simple]**, **[!UICONTROL Personnalisé]** ou **[!UICONTROL Clé API]**. Dans notre exemple, nous choisissons le type « Basic » et spécifions le nom d’utilisateur et le mot de passe pour l’appel API.
 
    ![](../assets/journeyuc2_10.png)
 
@@ -86,7 +87,7 @@ Nous devons aussi vérifier si la personne a une réservation dans le système d
    }
    ```
 
-   * **[!UICONTROL Valeurs dynamiques]** : entrez le paramètre correspondant à la clé utilisée pour identifier chaque client, « id » dans cet exemple. La valeur de ce paramètre sera définie pendant le parcours.
+   * **[!UICONTROL Valeurs dynamiques]** : entrez le paramètre correspondant à la clé utilisée pour identifier chaque client, « id » dans cet exemple. La valeur de ce paramètre sera définie dans le parcours.
 
    ![](../assets/journeyuc2_11.png)
 

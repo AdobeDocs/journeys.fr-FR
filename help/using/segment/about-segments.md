@@ -2,6 +2,7 @@
 product: adobe campaign
 title: À propos des segments Adobe Experience Platform
 description: Découvrez comment configurer un segment Adobe Experience Platform
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '425'
+source-wordcount: '426'
 ht-degree: 100%
 ---
 # À propos des segments Adobe Experience Platform {#about-segments}
@@ -42,20 +43,20 @@ Les possibilités que vous apporte [!DNL Journey Orchestration] concernant les s
 
 * Accéder à la liste des segments Adobe Experience Platform. Pour plus d&#39;informations, consultez la section [Création d’un segment](../segment/creating-a-segment.md).
 * Créer des segments directement dans [!DNL Journey Orchestration] comme vous le faites avec le service de segmentation. Pour plus d&#39;informations, consultez la section [Création d’un segment](../segment/creating-a-segment.md).
-* Tirer parti des segments dans les conditions de votre parcours à l’aide de l’éditeur d’expression simple ou avancé. Pour plus d&#39;informations, consultez la section [Utilisation de segments dans des conditions](../segment/using-a-segment.md).
+* Tirer profit des segments dans les conditions de votre parcours à l’aide de l’éditeur d’expression simple ou avancé. Pour plus d&#39;informations, consultez la section [Utilisation de segments dans des conditions](../segment/using-a-segment.md).
 * Ajouter un événement de **[!UICONTROL qualification de segment]** à votre parcours pour écouter les entrées et les sorties des profils dans les segments Adobe Experience Platform. Pour plus d&#39;informations, consultez la section [Activités d’événement](../building-journeys/segment-qualification-events.md).
 
-## Méthode d’évaluation dans Journey Orchestration {#evaluation-method-in-journey-orchestration}
+## Méthode d’évaluation dans l’orchestration de parcours {#evaluation-method-in-journey-orchestration}
 
-Dans Journey Orchestration, les audiences sont générées à partir des définitions de segment à l’aide de l’une des méthodes d’évaluation suivantes :
+Dans l’orchestration de parcours, les audiences sont générées à partir des définitions de segment à l’aide de l’une des méthodes d’évaluation suivantes :
 
 * Segmentation par flux : la liste des audiences du segment est actualisée en temps réel pendant que de nouvelles données affluent dans le système.
 * Segmentation par lots : la liste des audiences du segment est mise à jour toutes les heures, en fonction des données arrivées au cours de la dernière heure.
 
-Le système détermine la segmentation par lots et la segmentation par flux pour chaque définition de segment, en fonction de la complexité et du coût de l’évaluation de la règle de segment.
+Le système détermine, pour chaque définition de segment, s’il s’agit d’une segmentation par lot ou par flux, en fonction de la complexité et du coût de l’évaluation de la règle de segment.
 
 Vous pouvez afficher la méthode d’évaluation pour chaque segment dans la colonne **[!UICONTROL Méthode d’évaluation]** de la liste des segments.
 
 Une fois que vous avez défini un segment pour la première fois, les profils sont ajoutés à l’audience lorsqu’ils remplissent les critères.
 
-Le renvoi de l’audience à partir de données antérieures peut prendre jusqu’à 24 heures. Une fois l’audience renvoyée, elle est constamment tenue à jour et toujours prête pour le ciblage.
+Le remplissage rétroactif de l’audience à partir de données antérieures peut prendre jusqu’à 24 heures. Une fois l’audience remplie rétroactivement, elle est constamment tenue à jour et toujours prête pour le ciblage.

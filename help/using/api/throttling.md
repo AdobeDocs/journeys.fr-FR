@@ -3,6 +3,7 @@ product: adobe campaign
 title: Utiliser l’API de limitation
 description: En savoir plus sur l’API de limitation
 products: journeys
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '836'
 ht-degree: 100%
 ---
 # Utiliser l’API de limitation
@@ -49,7 +50,7 @@ L’API de limitation vous permet de créer, de configurer et de surveiller vos 
 
 | Méthode | Chemin | Description |
 |---|---|---|
-| [!DNL POST] | list/throttlingConfigs | Obtention d’une liste des configurations de limitation |
+| [!DNL POST] | list/throttlingConfigs | Obtenir la liste des configurations de limitation du débit |
 | [!DNL POST] | /throttlingConfigs | Création d’une configuration de limitation |
 | [!DNL POST] | /throttlingConfigs/`{uid}`/deploy | Déploiement d’une configuration de limitation |
 | [!DNL POST] | /throttlingConfigs/`{uid}`/undeploy | Annulation du déploiement d’une configuration de limitation |
@@ -187,7 +188,7 @@ Cas d’utilisation n°3 : **annulation du déploiement et suppression d’une 
 
 Cas d’utilisation n°4 : **suppression d’une configuration de limitation déployée**
 
-En un seul appel d’API, vous pouvez annuler le déploiement et supprimer la configuration à l’aide du paramètre forceDelete.
+En un seul appel API, vous pouvez annuler le déploiement et supprimer la configuration à l’aide du paramètre forceDelete.
 
 1. list
 1. delete, avec le paramètre forceDelete
@@ -206,7 +207,7 @@ Cas d’utilisation n°5 : **mise à jour d’une configuration de limitation d
 
 Lorsque le déploiement d’une configuration est annulé, celle-ci est marquée comme inactive au niveau de l’exécution et le traitement des événements en attente se poursuit pendant 24 heures. Elle est ensuite supprimée du service d’exécution.
 
-Une fois la configuration non déployée, il est possible de la mettre à jour et de la redéployer. Vous créerez alors une nouvelle configuration d’exécution, qui sera prise en compte dans l’exécution des actions à venir.
+Une fois le déploiement d’une configuration annulé, il est possible de la mettre à jour et de la redéployer. Cette opération crée une nouvelle configuration d’exécution qui sera prise en compte lors de l’exécution des prochaines actions.
 
 Lors de la mise à jour d’une configuration déjà déployée, les nouvelles valeurs sont prises en compte immédiatement. Les ressources système sous-jacentes sont automatiquement adaptées. Cette opération est optimale par rapport à l’annulation du déploiement, puis au redéploiement de la configuration.
 

@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Champs de récupération des données des événements journeyStep
 description: Champs de récupération des données des événements journeyStep
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 4df471ae-c6b7-452e-8e44-a108d0da276f
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '431'
 ht-degree: 100%
 ---
 # Champs de récupération des données des événements journeyStep {#sharing-fetch-fields}
@@ -34,7 +35,7 @@ Type : long
 
 ## fetchTypeInError
 
-Définit si la récupération en erreur se trouve sur Adobe Experience Platform ou sur une source de données personnalisée.
+Définit si la récupération en erreur provient d’Adobe Experience Platform ou d’une source de données personnalisée.
 
 Type : chaîne
 
@@ -56,7 +57,7 @@ Valeurs :
 
 ## fetchErrorCode
 
-Code de l’erreur de récupération. Présent si l’erreur comporte un code, par exemple HTTP. Par exemple, si actionExecError contient http, le code 404 représente l’erreur HTTP 404.
+Code de l’erreur de récupération. Présent si l’erreur comporte un code, par exemple HTTP. Par exemple, si actionExecError est http, le code 404 représente l’erreur HTTP 404.
 
 Type : chaîne
 
@@ -94,7 +95,7 @@ Type : long
 
 ## fetchPlatformTotalTime
 
-Laps de temps total en millisecondes consacré à la récupération des données sur Adobe Experience Platform. Remarque : ce laps de temps est calculé à partir du moment où le moteur envoie l’événement d’enrichissement au service d’enrichissement et reçoit la réponse.
+Laps de temps total en millisecondes consacré à la récupération des données sur Adobe Experience Platform. Remarque : ce laps de temps est calculé à partir du moment où le moteur envoie l’évènement d’enrichissement au service d’enrichissement et reçoit la réponse.
 
 Type : long
 
@@ -106,7 +107,7 @@ Type : long
 
 ## fetchCustomTotalTime
 
-Laps de temps consacré à la récupération des données personnalisées en millisecondes. Remarque : ce laps de temps est calculé à partir du moment où le moteur envoie l’événement d’enrichissement au service d’enrichissement et reçoit la réponse
+Laps de temps consacré à la récupération des données personnalisées en millisecondes. Remarque : ce laps de temps est calculé à partir du moment où le moteur envoie l’évènement d’enrichissement au service d’enrichissement et reçoit la réponse
 
 Type : long
 

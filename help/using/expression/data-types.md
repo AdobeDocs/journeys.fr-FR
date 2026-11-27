@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Types de données
 description: En savoir plus sur les types de données dans les expressions avancées
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '719'
+source-wordcount: '720'
 ht-degree: 100%
 ---
 # Types de données {#concept_gp3_rj5_dgb}
@@ -118,7 +119,7 @@ Format de sérialisation : utilisation de « . » comme séparateur décimal.
 
 **Description**
 
-Valeur booléenne en minuscules : true ou false
+Valeur booléenne en minuscules : vrai ou faux
 
 Format JSON : booléen
 
@@ -150,9 +151,9 @@ Format JSON : chaîne.
 
 Format : AAAA-MM-JJ (ISO-8601), par exemple : « 2021-03-11 ».
 
-Elle doit être encapsulée dans une fonction toDateOnly.
+Elle peut être encapsulée dans une fonction toDateOnly.
 
-Il utilise DateTimeFormatter SO_LOCAL_DATE_TIME pour désérialiser et sérialiser la valeur. [En savoir plus](https://datatracker.ietf.org/doc/html/rfc3339#section-5.6)
+DateTimeFormatter ISO_LOCAL_DATE_TIME est utilisé pour désérialiser et sérialiser la valeur. [En savoir plus](https://datatracker.ietf.org/doc/html/rfc3339#section-5.6)
 
 **Représentation littérale**
 
@@ -178,11 +179,11 @@ Ce type ne stocke ni ne représente un fuseau horaire. Il s’agit plutôt d’u
 
 Il ne peut pas représenter un instant sur la ligne de temps sans informations supplémentaires telles qu’un décalage ou un fuseau horaire.
 
-Elle doit être encapsulée dans une fonction toDateTimeOnly.
+Elle peut être encapsulée dans une fonction toDateTimeOnly.
 
 Format de sérialisation : format date-heure avec décalage étendu ISO-8601.
 
-Il utilise DateTimeFormatter SO_LOCAL_DATE_TIME pour désérialiser et sérialiser la valeur. [En savoir plus](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#ISO_LOCAL_DATE_TIME")
+DateTimeFormatter ISO_LOCAL_DATE_TIME est utilisé pour désérialiser et sérialiser la valeur. [En savoir plus](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html#ISO_LOCAL_DATE_TIME")
 
 **Représentation littérale**
 
@@ -203,11 +204,11 @@ date("2021-02-19T00.00")
 
 Constante de date et d’heure qui tient également compte du fuseau horaire. Elle représente une valeur de date et d’heure avec un décalage par rapport à UTC.
 
-Elle peut être vue comme un point de la ligne du temps avec les informations supplémentaires du décalage. C’est une façon de représenter un « moment » précis en un point du globe.
+Elle peut être considérée comme un instant précis, avec des informations supplémentaires sur le décalage. C’est une façon de représenter un « moment » précis en un point du globe.
 
 Format JSON : chaîne.
 
-Elle doit être encapsulée dans une fonction toDateTime.
+Elle peut être encapsulée dans une fonction toDateTime.
 
 Format de sérialisation : format date-heure avec décalage étendu ISO-8601.
 

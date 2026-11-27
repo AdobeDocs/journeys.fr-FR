@@ -3,13 +3,12 @@ product: adobe campaign
 title: Création d’un profil de test
 description: En savoir plus sur la création d’un profil de test
 exl-id: f1be46a8-04b9-4f40-b18e-9099099d2e1c
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+badge: label="Hérité" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '796'
+source-wordcount: '797'
 ht-degree: 100%
-
 ---
-
 # Créer des profils de test {#create-test-profiles}
 
 
@@ -25,7 +24,7 @@ Les profils de test sont requis lors de l&#39;utilisation du mode test dans un p
 
 Il existe différentes manières de créer un profil de test dans Adobe Experience Platform. Dans cette documentation, nous nous concentrons sur deux méthodes : le téléchargement d&#39;un [fichier CSV](../building-journeys/creating-test-profiles.md#create-test-profiles-csv) et l&#39;utilisation d&#39;[appels d&#39;API](../building-journeys/creating-test-profiles.md#create-test-profiles-api). Vous pouvez également télécharger un fichier json dans un jeu de données. Pour ce faire, reportez-vous à la [documentation sur l&#39;ingestion de données](https://experienceleague.adobe.com/docs/experience-platform/ingestion/tutorials/ingest-batch-data.html?lang=fr#add-data-to-dataset).
 
-Ces méthodes d’import vous permettent également de mettre à jour les attributs de profil. Vous pouvez ainsi transformer un profil existant en profil de test. Il vous suffit d’utiliser un fichier ou un appel d’API similaire et d’inclure uniquement le champ « testProfile » avec la valeur « true ».
+Ces méthodes d’import vous permettent également de mettre à jour les attributs de profil. Vous pouvez ainsi transformer un profil existant en profil de test. Il vous suffit d’utiliser un fichier ou un appel API similaire et d’inclure uniquement le champ « testProfile » avec la valeur « true ».
 
 La création d&#39;un profil de test est similaire à la création de profils classiques dans Adobe Experience Platform. Pour plus d&#39;informations, consultez la [documentation du profil client en temps réel](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=fr).
 
@@ -80,7 +79,7 @@ Vous devez ensuite **créer le jeu de données** dans lequel les profils seront 
 Dans Adobe Experience Platform, vous pouvez créer des profils en téléchargeant un fichier CSV contenant les différents champs de profil dans votre jeu de données. Cette méthode est la plus simple.
 
 1. Créez un fichier CSV simple à l&#39;aide d&#39;un tableur.
-1. Ajoutez une colonne pour chaque champ nécessaire. Assurez-vous d’ajouter le champ de l&#39;’dentité principale (« personID » dans l’exemple ci-dessus) et le champ « testProfile » défini sur « true ».
+1. Ajoutez une colonne pour chaque champ nécessaire. Assurez-vous d’ajouter le champ d’identité principale (« personID » dans l’exemple ci-dessus) et le champ « testProfile » défini sur « true ».
    ![](../assets/test-profiles-11.png)
 1. Ajoutez une ligne par profil et remplissez les valeurs de chaque champ.
    ![](../assets/test-profiles-12.png)
@@ -113,7 +112,7 @@ Vous devez utiliser un schéma de profil contenant le mixin « Détails du test
 
 Lors de la création d&#39;un profil, veillez à transmettre la valeur : testProfile = true.
 
-Veuillez noter que vous pouvez également mettre à jour un profil existant pour remplacer son indicateur testProfile par « true ».
+Veuillez noter que vous pouvez également mettre à jour un profil existant pour définir son indicateur testProfile sur « true ».
 
 Voici un exemple d&#39;appel API pour créer un profil de test :
 

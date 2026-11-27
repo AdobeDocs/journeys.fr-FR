@@ -2,6 +2,7 @@
 product: adobe campaign
 title: À propos de la configuration des actions personnalisées
 description: Découvrez comment configurer une action personnalisée
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '376'
 ht-degree: 100%
 ---
 # À propos de la configuration des actions personnalisées {#concept_sxy_bzs_dgb}
@@ -38,11 +39,11 @@ Si vous utilisez un système tiers pour envoyer des messages ou si vous souhaite
 
 Les limites sont répertoriées dans [cette page](../about/limitations.md).
 
-Dans les paramètres d’action personnalisée, vous pouvez transmettre une collection simple, ainsi qu’une collection d’objets. En ce qui concerne les limitations, reportez-vous à [cette page](../usecase/collections.md#limitations). Notez également qu’un format spécifique est attendu pour les paramètres (par exemple : chaîne, décimal, etc.). Vous devez veiller au respect de cette exigence. Reportez-vous à ce [cas d’utilisation](../usecase/collections.md).
+Dans les paramètres d’action personnalisée, vous pouvez transmettre une collection simple, ainsi qu’une collection d’objets. En ce qui concerne les limitations, reportez-vous à [cette page](../usecase/collections.md#limitations). Notez également qu’un format spécifique est attendu pour les paramètres (par exemple : chaîne, décimal, etc.). Vous devez veiller à respecter ces formats attendus. Reportez-vous à ce [cas d’utilisation](../usecase/collections.md).
 
 Les principales étapes nécessaires pour configurer une action personnalisée sont les suivantes :
 
-1. Dans la liste **[!UICONTROL Actions]**, cliquez sur **[!UICONTROL Ajouter]** pour créer une action. Le volet de configuration des actions s&#39;ouvre dans la droite de l&#39;écran.
+1. Dans la liste **[!UICONTROL Actions]**, cliquez sur **[!UICONTROL Ajouter]** pour créer une action. Le volet de configuration des actions s’ouvre à droite de l’écran.
 
    ![](../assets/custom2.png)
 

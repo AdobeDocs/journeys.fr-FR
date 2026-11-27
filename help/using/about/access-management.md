@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Gestion des accès
 description: En savoir plus sur la gestion des accès.
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1009'
+source-wordcount: '1010'
 ht-degree: 100%
 ---
 # Gestion des accès{#concept_rfj_wpt_52b}
@@ -158,7 +159,7 @@ L’utilisateur doit alors recevoir un e-mail le redirigeant vers votre instance
 ## Utilisation des sandbox {#sandboxes}
 
 [!DNL Journey Orchestration] vous permet de partitionner votre instance en environnements virtuels séparés appelés sandbox.
-Les sandbox sont affectés par le biais des profils de produit dans Admin console. Pour plus d’informations sur l’affectation de sandbox, consultez cette [section](../about/access-management.md#create-product-profile).
+Les sandbox sont affectés par le biais des profils de produit dans Admin Console. Pour plus d’informations sur l’affectation de sandbox, consultez cette [section](../about/access-management.md#create-product-profile).
 
 [!DNL Journey Orchestration] reflète les environnements Sandbox Adobe Experience Platform qui ont été créés pour une organisation donnée.
 Vous pouvez créer ou réinitialiser des sandbox Adobe Experience Platform à partir de votre instance Adobe Experience Platform. Consultez le [Guide de l’utilisateur de Sandbox](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/user-guide.html?lang=fr) pour connaître la procédure à suivre.
