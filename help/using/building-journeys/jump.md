@@ -3,11 +3,8 @@ product: adobe campaign
 title: Passage d’un parcours à un autre
 description: Passage d’un parcours à un autre
 badge: label="Hérité" type="Informative"
-feature: Journeys
-role: User
-level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+source-git-commit: fb1fab0403c7e717d85ead842f3e4df7e34782c4
 workflow-type: tm+mt
 source-wordcount: '857'
 ht-degree: 100%
