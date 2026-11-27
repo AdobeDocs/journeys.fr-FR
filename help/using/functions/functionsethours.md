@@ -2,6 +2,7 @@
 product: adobe campaign
 title: setHours
 description: En savoir plus sur la fonction setHours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,14 +19,14 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '106'
+source-wordcount: '107'
 ht-degree: 100%
 ---
 # setHours {#setHours}
 
-Définit les heures d’une date ou d’une date sans prise en compte du fuseau horaire. Par exemple, si vous voulez attendre jusqu’à une certaine heure demain, vous pouvez forcer l’heure.
+Définit les heures d’une date et heure ou d’une date et heure sans prise en compte du fuseau horaire. Par exemple, si vous voulez attendre jusqu’à une certaine heure demain, vous pouvez forcer l’heure.
 
 ## Catégorie
 

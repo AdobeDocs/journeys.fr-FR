@@ -2,6 +2,7 @@
 product: adobe campaign
 title: toDecimal
 description: En savoir plus sur la fonction toDecimal
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '76'
+source-wordcount: '77'
 ht-degree: 100%
 ---
 # toDecimal {#toDecimal}
@@ -41,7 +42,7 @@ Conversion
 |--- |--- |
 | chaîne | convertit la valeur de la chaîne en valeur décimale |
 | dateTime | convertit la date en millisecondes (nombre de millisecondes depuis le début de l’époque) |
-| booléen | convertit la valeur booléenne en 1 si true, 0 si false |
+| booléen | Convertit la valeur booléenne en 1 si vrai, 0 si faux. |
 | entier | convertit en décimal (exemple : 1 devient 1,0) |
 
 ## Signatures et types renvoyés

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Test du parcours
 description: En savoir plus sur le test d’un parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: be413905-0631-4229-a954-80a92651206d
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1657'
+source-wordcount: '1658'
 ht-degree: 100%
-
 ---
-
 # Test du parcours{#testing_the_journey}
 
 
@@ -32,7 +31,7 @@ Seuls les profils de test peuvent rejoindre un parcours en mode test. Vous pouve
 
 Pour utiliser le mode test, procédez comme suit :
 
-1. Avant de tester votre parcours, vérifiez qu&#39;il est valide et qu&#39;il ne comporte aucune erreur, sans quoi il vous sera impossible de lancer un test. Consultez [cette section](../about/troubleshooting.md#section_h3q_kqk_fhb). Un symbole d’avertissement est affiché en cas d’erreur.
+1. Avant de tester votre parcours, vérifiez qu’il est valide et qu’il ne comporte aucune erreur. sans quoi il vous sera impossible de lancer un test d’un parcours comportant des erreurs. Consultez [cette section](../about/troubleshooting.md#section_h3q_kqk_fhb). Un symbole d’avertissement est affiché en cas d’erreur.
 
 1. Pour activer le mode test, cliquez sur le bouton bascule **[!UICONTROL Test]** dans le coin supérieur droit de l’écran.
 
@@ -64,13 +63,13 @@ Pour utiliser le mode test, procédez comme suit :
 
 * Une interface permet de déclencher des événements sur le parcours testé. Cependant, des événements peuvent également être envoyés par des systèmes tiers tels que Postman.
 * Seules les personnes identifiées comme « profils de test » dans le service de profil client en temps réel seront autorisées à entrer dans le parcours testé. Reportez-vous à cette [section](../building-journeys/creating-test-profiles.md).
-* Le mode test n’est disponible que dans les parcours dans un état de brouillon qui utilisent un espace de noms. Le mode test doit vérifier si une personne qui participe au parcours est un profil de test ou non et doit donc être en mesure d’accéder à Adobe Experience Platform.
+* Le mode test n’est disponible que dans les parcours dans un état de brouillon qui utilisent un espace de noms. Le mode test doit vérifier si une personne entrant dans le parcours est un profil de test ou non et doit donc être en mesure d’accéder à Adobe Experience Platform.
 * Le nombre maximal de profils de test pouvant entrer dans un parcours au cours d’une session de test est de 100.
-* Lorsque vous désactivez le mode test, les parcours sont vidés de toutes les personnes qui y sont entrées dans le passé ou qui s’y trouvent actuellement. Les rapports son également effacés.
+* Lorsque vous désactivez le mode test, le parcours est vidé de toutes les personnes qui y sont entrées dans le passé ou qui s’y trouvent actuellement. Les rapports son également effacés.
 * Vous pouvez activer/désactiver le mode test autant de fois que nécessaire.
 * Vous ne pouvez pas modifier votre parcours lorsque le mode test est activé. En mode test, vous pouvez publier directement le parcours, sans avoir à désactiver le mode test avant.
-* Lors qu&#39;un partage est atteint, la branche supérieure est toujours choisie. Vous pouvez réorganiser la position des branches partagées si vous souhaitez que le test choisisse un autre chemin.
-* Pour optimiser les performances et empêcher l’utilisation des ressources obsolètes, tous les parcours en mode test qui n’ont pas été déclenchés pendant une semaine repassent au statut Brouillon.
+* Lorsqu’un fractionnement est atteint, la branche supérieure est toujours choisie. Vous pouvez réorganiser la position des branches du fractionnement si vous souhaitez que le test choisisse un autre chemin.
+* Pour optimiser les performances et éviter une utilisation obsolète des ressources, tous les parcours en mode test qui n’ont pas été déclenchés pendant une semaine repassent au statut brouillon.
 
 ## Transformation d’un profil en profil de test{#turning-profile-into-test}
 
@@ -80,15 +79,15 @@ Pour ce faire, la méthode la plus simple consiste à utiliser une activité d�
 
 ## Création d’un profil de test{#create-test-profile}
 
-Si vous souhaitez créer un profil de test, la procédure à suivre est identique à celle utilisée pour créer un profil dans Adobe Experience Platform. Il est effectué par le biais d’appels API. Voir cette [page](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=fr)
+Si vous souhaitez créer un nouveau profil de test, la procédure à suivre est identique à celle utilisée pour créer un profil dans Adobe Experience Platform. Il est effectué par le biais d’appels API. Voir cette [page](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=fr)
 
 Vous devez utiliser un schéma de profil contenant le mixin « Détails du test de profil ». L&#39;indicateur testProfile fait partie de ce mixin.
 
 Lors de la création d&#39;un profil, veillez à transmettre la valeur : testProfile = true.
 
-Veuillez noter que vous pouvez également mettre à jour un profil existant pour remplacer son indicateur testProfile par « true ».
+Veuillez noter que vous pouvez également mettre à jour un profil existant pour définir son indicateur testProfile sur « true ».
 
-Voici un exemple d&#39;appel API pour créer un profil de test :
+Voici un exemple d’appel API pour créer un profil de test :
 
 ```
 curl -X POST \
@@ -140,13 +139,13 @@ Le bouton **[!UICONTROL Déclencher un événement]** vous permet de configurer 
 >
 >Lorsque vous déclenchez un événement en mode test, un événement réel est généré, ce qui signifie qu’il sera également utilisé pour un autre parcours qui écoute cet événement.
 
-Vous devez, au préalable, savoir quels profils sont identifiés comme profils de test dans Adobe Experience Platform. En effet, le mode test autorise uniquement ces profils dans le parcours et l’événement doit contenir un identifiant. L’identifiant attendu dépend de la configuration de l’événement. Il peut s’agir d’un ECID ou d’une adresse e-mail, par exemple. La valeur de cette clé doit être ajoutée dans le champ **Identifiant du profil**.
+Vous devez, au préalable, savoir quels profils sont identifiés comme profils de test dans Adobe Experience Platform. En effet, le mode test autorise uniquement ces profils dans le parcours et l’événement doit contenir un ID. L’identifiant attendu dépend de la configuration de l’événement. Il peut s’agir d’un ECID ou d’une adresse e-mail, par exemple. La valeur de cette clé doit être ajoutée dans le champ **Identifiant du profil**.
 
 >[!NOTE]
 >
 >Une liste déroulante s’affiche pour les champs qui prévoient une énumération. Il vous suffit de sélectionner l’une des valeurs disponibles.
 
-Si votre parcours contient plusieurs événements, sélectionnez-les dans la liste déroulante. Ensuite, pour chaque événement, configurez les champs transmis et l&#39;exécution de l&#39;envoi de l’événement. L’interface vous permet de transmettre les informations appropriées dans le payload de l’événement et de vous assurer que le type d’information est correct. Le mode test enregistre les derniers paramètres utilisés dans une session de test en vue d’une utilisation ultérieure.
+Si votre parcours contient plusieurs événements, sélectionnez-les dans la liste déroulante. Ensuite, pour chaque événement, configurez les champs transmis et l’exécution de l’envoi de l’événement. L’interface vous permet de transmettre les informations appropriées dans la payload de l’événement et de vous assurer que le type d’information est correct. Le mode test enregistre les derniers paramètres utilisés dans une session de test en vue d’une utilisation ultérieure.
 
 ![](../assets/journeytest4.png)
 
@@ -162,7 +161,7 @@ Lorsque vous cliquez sur le bouton **[!UICONTROL Envoyer]**, le test commence. L
 
 Lorsque vous sélectionnez un autre profil de test dans l’écran de configuration de l’événement et exécutez à nouveau le test, le flux visuel est effacé et affiche le chemin de la nouvelle personne.
 
-Lors de l’ouverture d’un parcours dans le test, le chemin affiché correspond au dernier test exécuté.
+Lors de l’ouverture d’un parcours en mode test, le chemin affiché correspond au dernier test exécuté.
 
 Le flux visuel fonctionne que l’événement soit déclenché par l’interface ou de manière externe (à l’aide de Postman, par exemple).
 
@@ -170,7 +169,7 @@ Le flux visuel fonctionne que l’événement soit déclenché par l’interface
 
 Le mode test est également disponible pour les parcours qui utilisent un événement basé sur des règles. Pour plus d’informations sur les événements de test, consultez [cette page](../event/about-events.md).
 
-Lors du déclenchement d’un événement, l’écran **Configuration de l’événement** vous permet de définir les paramètres d’événement à transmettre au test. Vous pouvez afficher la condition de l’identifiant d’événement en cliquant sur l’icône Info-bulle dans la partie supérieure droite. Une info-bulle est également disponible en regard de chaque champ qui fait partie de l’évaluation des règles.
+Lors du déclenchement d’un événement, l’écran **Configuration de l’événement** vous permet de définir les paramètres d’événement à transmettre au test. Vous pouvez afficher la condition de l’identifiant d’événement en cliquant sur l’icône d’infobulle dans la partie supérieure droite. Une infobulle est également disponible en regard de chaque champ qui fait partie de l’évaluation des règles.
 
 ![](../assets/alpha-event8.png)
 
@@ -186,7 +185,7 @@ Le bouton **[!UICONTROL Afficher le journal]** vous permet d’afficher les rés
 >
 >Dans les journaux de test, en cas d’erreur lors de l’appel d’un système tiers (source de données ou action), le code d’erreur et la réponse d’erreur s’affichent.
 
-Le nombre de personnes (ou instances) actuellement dans le parcours s’affiche. Voici des informations utiles qui s’affichent pour chaque personne :
+Le nombre de personnes (ou instances) actuellement dans le parcours s’affiche. Voici des informations utiles qui s’affichent pour chaque individu :
 
 * _ID_ : identifiant interne de la personne dans le parcours. Il peut être utilisé à des fins de débogage.
 * _currentstep_ : étape à laquelle se trouve la personne dans le parcours. Nous vous recommandons d’ajouter des libellés à vos activités afin de les identifier plus facilement.
@@ -198,7 +197,7 @@ Le nombre de personnes (ou instances) actuellement dans le parcours s’affiche.
 * _transitionHistory_ : liste des étapes suivies par la personne. Pour les événements, le payload s’affiche.
 * _actionExecutionErrors_ : informations sur les erreurs qui se sont produites.
 
-Voici les différents statuts du parcours d’une personne :
+Voici les différents statuts du parcours d’un individu :
 
 * _En cours_ : la personne se trouve actuellement dans le parcours.
 * _Terminé_ : la personne est à la fin du parcours.

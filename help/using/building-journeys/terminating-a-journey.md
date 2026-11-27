@@ -1,17 +1,18 @@
 ---
 product: adobe campaign
-title: Terminaison d’un parcours
+title: Terminer un parcours
 description: Découvrez comment terminer un parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2d1b9d6b-0a53-436c-b251-ce77cb931aaa
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '437'
+source-wordcount: '438'
 ht-degree: 100%
 ---
-# Terminaison d’un parcours
+# Terminer un parcours
 
 
 >[!CAUTION]
@@ -32,11 +33,11 @@ Les options **[!UICONTROL Arrêter]** et **[!UICONTROL Fermer aux nouvelles entr
 
 ## Fermeture d&#39;un parcours
 
-Vous pouvez fermer un parcours manuellement pour vous assurer que les clients qui l&#39;ont déjà rejoint puissent terminer leur chemin, mais que les nouveaux utilisateurs ne puissent pas le rejoindre.
+Vous pouvez fermer un parcours manuellement pour vous assurer que les clientes et clients qui l’ont déjà rejoint puissent terminer leur parcours, mais que les nouveaux utilisateurs et nouvelles utilisatrices ne puissent pas le rejoindre.
 
 Lorsqu&#39;un parcours est fermé, le statut **[!UICONTROL Fermé (aucune entrée)]** lui est attribué. Au-delà de la temporisation globale par défaut de 30 jours, le statut du parcours passe à **Terminé**. Consultez cette [section](../building-journeys/changing-properties.md#entrance).
 
-La version dun parcours fermé ne peut être redémarrée ni supprimée. Vous pouvez la dupliquer ou en créer une nouvelle version. Seuls les parcours terminés peuvent être supprimés.
+La version d’un parcours fermé ne peut être redémarrée ni supprimée. Vous pouvez la dupliquer ou en créer une nouvelle version. Seuls les parcours terminés peuvent être supprimés.
 
 Pour fermer un parcours, pointez dessus dans la liste, puis cliquez sur **[!UICONTROL Fermer aux nouvelles entrées]**.
 
@@ -56,7 +57,7 @@ Vous pouvez également réaliser les opérations suivantes :
 
 Vous pouvez arrêter un parcours lorsqu&#39;une urgence s&#39;est produite et qu&#39;il doit être mis fin immédiatement à tout processus.
 
-La version dun parcours arrêté ne peut pas être redémarrée.
+La version d’un parcours arrêté ne peut pas être redémarrée.
 
 Lorsqu’un parcours est arrêté, le statut **[!UICONTROL Arrêté]** lui est attribué.
 

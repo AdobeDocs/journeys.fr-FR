@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Interface utilisateur
 description: En savoir plus sur l’interface utilisateur
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1043'
 ht-degree: 100%
 ---
 # Interface d’utilisation{#concept_rcq_lqt_52b}
@@ -66,7 +67,7 @@ Une barre de recherche vous permet de rechercher un élément dans les listes **
 
 Pour accéder aux **[!UICONTROL filtres]**, cliquez sur l’icône en forme de filtre en haut à gauche de la liste. Le menu Filtres permet de filtrer les éléments affichés en fonction de différents critères. Il est possible d’afficher uniquement les éléments d’un certain type ou dans un statut donné, ceux que vous avez créés, ou ceux que vous avez modifiés au cours des 30 derniers jours.
 
-Pour filtrer des éléments en fonction de la date de création et de l’utilisateur, utilisez les **[!UICONTROL filtres de création]** contenus dans les listes **[!UICONTROL Sources de données]**, **[!UICONTROL Événements]** et **[!UICONTROL Actions]**. Vous pouvez, par exemple, choisir de n’afficher que les événements créés au cours des 30 derniers jours.
+Pour filtrer des éléments en fonction de la date de création et de l’utilisateur, utilisez les **[!UICONTROL filtres de création]** contenus dans les listes **[!UICONTROL Sources de données]**, **[!UICONTROL Événements]** et **[!UICONTROL Actions]**. Vous pouvez, par exemple, choisir de n’afficher que les événements que vous avez créés au cours des 30 derniers jours.
 
 Dans la liste des parcours (page **[!UICONTROL Accueil]**), outre les **[!UICONTROL filtres de création]**, vous pouvez également filtrer les parcours affichés en fonction de leur statut, de leur type et de leur version (**[!UICONTROL filtres de statut et de version]**). Le type peut être : **[!UICONTROL Événement unitaire]** ou **[!UICONTROL Qualification de segment]**. Vous pouvez aussi choisir d’afficher uniquement les parcours qui utilisent un événement, un groupe de champs ou une action spécifique (**[!UICONTROL Filtres d’activité]** et **[!UICONTROL Filtres de données]**). Les **[!UICONTROL Filtres de publication]** vous permettent de sélectionner une date de publication ou un utilisateur. Il est possible, par exemple, de n’afficher que les dernières versions des parcours actifs publiées hier. Consultez [cette page](../building-journeys/using-the-journey-designer.md).
 
@@ -167,11 +168,11 @@ Volet de configuration de ces éléments :
     <td>Tabulation</td>
   </tr>
   <tr>
-    <td>Enregistrement des modifications et fermeture du volet de configuration</td>
+    <td>Enregistrez les modifications et fermez le volet de configuration.</td>
     <td>Enter</td>
   </tr>
   <tr>
-    <td>Rejet des modifications et fermeture du volet de configuration</td>
+    <td>Ignorez les modifications et fermez le volet de configuration.</td>
     <td>Échap</td>
   </tr>
   <tr>
@@ -214,7 +215,7 @@ Déclenchez un événement dans un parcours basé sur des segments pour lequel l
     <td>Enter</td>
   </tr>
   <tr>
-    <td>Fermeture de la fenêtre</td>
+    <td>Fermez la fenêtre.</td>
     <td>Échap</td>
   </tr>
   <tr>

@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Passage d’un parcours à un autre
 description: Passage d’un parcours à un autre
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 520376aa-2cb5-46d6-8f21-3e03544f5da1
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '855'
+source-wordcount: '857'
 ht-degree: 100%
-
 ---
-
 # Passage d’un parcours à un autre {#jump}
 
 
@@ -27,7 +26,7 @@ ht-degree: 100%
 
 L’activité d’action **[!UICONTROL Saut]** permet d’inviter des individus à passer d’un parcours à un autre. Cette fonctionnalité permet d’effectuer les opérations suivantes :
 
-* simplifier la conception de parcours très complexes en les divisant en plusieurs autres ;
+* simplifier la conception des parcours très complexes en les divisant en plusieurs parcours distincts ;
 * créer des parcours basés sur des schémas de parcours communs et réutilisables.
 
 Dans le parcours d’origine, il suffit d’ajouter une activité **[!UICONTROL Saut]** et de sélectionner un parcours cible. Lorsque la personne parvient à l’étape de **[!UICONTROL saut]**, un événement interne est envoyé au premier événement du parcours cible. Si l’action **[!UICONTROL Saut]** réussit, l’individu continue à progresser dans le parcours. Le comportement est similaire aux autres actions.
@@ -41,18 +40,18 @@ Voici les différentes étapes du processus d’exécution :
 
 Le **parcours A** est déclenché par un événement externe :
 
-1. Le parcours A reçoit un événement externe lié à un individu.
+1. Le parcours A reçoit un événement externe lié à une personne.
 1. L’individu atteint l’étape du **[!UICONTROL saut]**.
 1. L’individu est amené au parcours B et passe aux étapes suivantes du parcours A, suite à l’étape du **[!UICONTROL saut]**.
 
 Dans le parcours B, le premier événement est déclenché en interne, via l’activité **[!UICONTROL Saut]** depuis le parcours A :
 
-1. Le parcours B a reçu un événement interne du parcours A.
-1. L’individu commence à effectuer le parcours B.
+1. Le parcours B a reçu un événement interne provenant du parcours A.
+1. La personne commence à progresser dans le parcours B.
 
 >[!NOTE]
 >
->Le parcours B peut également être déclenché par un événement externe.
+>Le parcours B peut également être déclenché par un événement externe.
 
 ## Bonnes pratiques et limites
 
@@ -83,7 +82,7 @@ Dans le parcours B, le premier événement est déclenché en interne, via l’
    ![](../assets/jump2.png)
 
 1. Cliquez dans le champ **Parcours cible**.
-La liste contient toutes les versions de parcours en version brouillon, version active ou en mode test. Les parcours qui utilisent un autre espace de noms ou commençant par un événement de **qualification de segment** ne sont pas disponibles. Les parcours cible qui créeraient un schéma de boucle sont également filtrés.
+La liste affiche toutes les versions de parcours en mode brouillon, actives ou en mode test. Les parcours qui utilisent un autre espace de noms ou commençant par un événement de **qualification de segment** ne sont pas disponibles. Les parcours cibles susceptibles de créer une boucle sont également exclus de la liste.
 
    ![](../assets/jump3.png)
 
@@ -112,11 +111,11 @@ Lorsqu’une activité **[!UICONTROL Saut]** est configurée dans un parcours, u
 
 ![](../assets/jump7.png)
 
-## Résolution des problèmes
+## Dépannage
 
 Lorsque le parcours est publié ou en mode test, des erreurs se produisent dans les cas suivants :
-* le parcours cible n’existe plus ;
-* le parcours cible est en version brouillon, fermé ou arrêté ;
+* Le parcours cible n’existe plus.
+* Le parcours cible est en mode brouillon, fermé ou arrêté.
 * le premier événement du parcours cible a changé et le mapping est interrompu.
 
 ![](../assets/jump6.png)

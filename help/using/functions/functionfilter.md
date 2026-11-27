@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: filter
-description: En savoir plus sur la fonction filter
+description: En savoir plus sur la fonction filtre
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '109'
+source-wordcount: '110'
 ht-degree: 100%
 ---
 # filter{#filter}
@@ -39,7 +40,7 @@ Liste
 
 | Paramètre | Type | Description |
 |-----------|------------------|------------------|
-| listToFilter | listObject | liste dʼobjects à filtrer. Il doit être une référence de champ. |
+| listToFilter | listObject | liste dʼobjets à filtrer. Il doit être une référence de champ. |
 | keyAttributeName | Chaîne | nom de lʼattribut dans les objets de la liste donnée, utilisé comme clé pour le filtrage |
 | keyValueList | list | tableau de valeurs clés pour le filtrage |
 
@@ -65,7 +66,7 @@ Renvoie une valeur listObject.
 
 ## Exemples
 
-Voici un exemple dʼune payload transmise dans un événement entrant « myevent » :
+Voici un exemple de charge utile transmise dans un événement entrant « myevent » :
 
 ```json
 "productListItems": [{
@@ -93,4 +94,4 @@ filter(
 )
 ```
 
-Renvoie une valeur listObject contenant les deux objets avec « product2 » et « product3 » comme id.
+Renvoie une valeur listObject contenant les deux objets avec « product2 » et « product3 » comme identifiant.

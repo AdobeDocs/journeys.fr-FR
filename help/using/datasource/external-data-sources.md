@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Sources de données externes
 description: Découvrir comment configurer des sources de données externes
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1429'
+source-wordcount: '1430'
 ht-degree: 100%
 ---
 # Sources de données externes {#concept_t2s_kqt_52b}
@@ -36,7 +37,7 @@ ht-degree: 100%
 
 Les sources de données externes vous permettent de définir une connexion à des systèmes tiers ; par exemple, si vous utilisez un système de réservation d’hôtels pour vérifier si la personne a réservé une chambre. Contrairement à la source de données Adobe Experience Platform intégrée, vous pouvez créer autant de sources de données externes que nécessaire.
 
-Les API REST utilisant POST ou GET et renvoyant JSON sont prises en charge. Les modes d’authentification par clé API, de base et personnalisée sont pris en charge.
+Les API REST utilisant POST ou GET et renvoyant du JSON sont prises en charge. Les modes d’authentification par clé API, de base et personnalisée sont pris en charge.
 
 Prenons l’exemple d’un service API météorologique que je souhaite utiliser pour personnaliser les comportements de mon parcours en fonction des données météorologiques en temps réel.
 
@@ -133,7 +134,7 @@ Cette authentification se compose de deux parties.
 
 La définition du point d’entrée à appeler pour générer le jeton d’accès :
 
-* endpoint : URL à utiliser pour générer le point d’entrée
+* point d’entrée : URL à utiliser pour générer le point d’entrée
 * Méthode de la requête HTTP sur le point d’entrée (GET ou POST)
 * headers : paires clé/valeur à injecter en tant qu’en-têtes dans cet appel, le cas échéant
 * body : décrit le corps de lʼappel en cas dʼutilisation de la méthode POST. Nous prenons en charge une structure de corps limitée, définie dans bodyParams (paires clé/valeur). bodyType décrit le format et le codage du corps dans lʼappel :
@@ -149,8 +150,8 @@ La définition de la méthode d’injection du jeton d’accès dans la requête
   * queryParam : indique que le jeton d’accès doit être injecté en tant que queryParam, le nom du paramètre de requête étant défini par la propriété tokenTarget. Par exemple, si tokenTarget est myQueryParam, l’URL de l’appel d’action est : _&lt;url>?myQueryParam=&lt;access token>_
 
 * tokenInResponse : indique comment extraire le jeton d’accès de l’appel d’authentification. Cette propriété peut être l’un des éléments suivants :
-  * &#39;response&#39; : indique que la réponse HTTP est le jeton d’accès ;
-  * un sélecteur dans un fichier JSON (en supposant que la réponse soit un fichier JSON, nous ne prenons pas en charge d’autres formats, tels que XML). Le format de ce sélecteur est _json://&lt;chemin d’accès à la propriété du jeton d’accès>_. Par exemple, si la réponse de l’appel est : _{ &quot;access_ token&quot;: &quot;theToken&quot;, &quot;timestamp&quot;: 12323445656 }_, tokenInResponse sera :_ json: //access_token_.
+  * « response » : indique que la réponse HTTP est le jeton d’accès.
+  * un sélecteur dans un JSON (en supposant que la réponse soit un JSON, nous ne prenons pas en charge d’autres formats, tels que XML) Le format de ce sélecteur est _json://&lt;chemin d’accès à la propriété du jeton d’accès>_. Par exemple, si la réponse de l’appel est : _{ &quot;access_ token&quot;: &quot;theToken&quot;, &quot;timestamp&quot;: 12323445656 }_, tokenInResponse sera :_ json: //access_token_.
 
 Le format de cette authentification est le suivant :
 
@@ -205,4 +206,4 @@ Vous pouvez modifier la durée de mise en cache du jeton pour une source de donn
 
 >[!NOTE]
 >
->La durée de mise en cache permet d’éviter un trop grand nombre d’appels aux points d’entrée d’authentification. La rétention des jetons d’authentification est mise en cache dans les services, il n’y a aucune persistance. Si un service est redémarré, il commence par un cache propre. Par défaut, la durée de mise en cache est de 1 heure. Dans la payload de l’authentification personnalisée, elle peut être adaptée en spécifiant une autre durée de rétention.
+>La durée de mise en cache permet d’éviter un trop grand nombre d’appels aux points d’entrée d’authentification. La durée de conservation du jeton d’authentification est mise en cache dans les services, il n’y a aucune persistance. Si un service est redémarré, il commence par un cache propre. Par défaut, la durée de mise en cache est de 1 heure. Dans la payload d’authentification personnalisée, elle peut être adaptée en spécifiant une autre durée de rétention.

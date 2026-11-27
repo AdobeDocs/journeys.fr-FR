@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Utilisation du concepteur de parcours
 description: En savoir plus sur l’utilisation du concepteur de parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 2f001e42-46dd-48aa-b3dd-23bfdf97e1c7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1526'
+source-wordcount: '1527'
 ht-degree: 100%
-
 ---
-
 # Utilisation du concepteur de parcours {#concept_m1g_5qt_52b}
 
 
@@ -34,7 +33,7 @@ Pour accéder aux **[!UICONTROL filtres]**, cliquez sur l’icône en forme de f
 
 ![](../assets/journey74.png)
 
-Toutes les versions de vos parcours apparaissent dans la liste, accompagnées d’un numéro. Consultez [cette page](../building-journeys/journey-versions.md).
+Toutes les versions de vos parcours apparaissent dans la liste avec leur numéro de version. Consultez [cette page](../building-journeys/journey-versions.md).
 
 ![](../assets/journey37.png)
 
@@ -90,7 +89,7 @@ Plusieurs activités (**[!UICONTROL Condition]**, **[!UICONTROL Action]**, etc.)
 
 ![](../assets/journey42.png)
 
-Différentes activités (événement, action, attente) peuvent être suivies de plusieurs chemins. Pour ce faire, placez votre curseur sur l&#39;activité en question et cliquez ensuite sur le symbole « + ». Seules les activités d&#39;événement et d&#39;attente peuvent être définies en parallèle. Si plusieurs événements sont définis en parallèle, le chemin choisi est celui du premier événement qui se produit.
+Différentes activités (événement, action, attente) peuvent être suivies de plusieurs chemins. Pour ce faire, placez votre curseur sur l&#39;activité en question et cliquez ensuite sur le symbole « + ». Seules les activités d’événement et d’attente peuvent être définies en parallèle. Si plusieurs événements sont définis en parallèle, le chemin choisi est celui du premier événement qui se produit.
 
 Lorsque vous écoutez un événement, nous vous recommandons de ne pas attendre indéfiniment qu&#39;il se produise. Notez qu&#39;il s&#39;agit d&#39;une bonne pratique et que cela n&#39;est, en aucun cas, obligatoire. Si vous souhaitez limiter l&#39;écoute d&#39;un ou de plusieurs événements à une période bien définie, vous devez placer en parallèle un ou plusieurs événements et une activité d&#39;attente. Consultez [cette section](../building-journeys/event-activities.md#section_vxv_h25_pgb).
 
@@ -110,7 +109,7 @@ Vous pouvez copier une ou plusieurs activités d&#39;un parcours et les coller s
 
 * Vous pouvez effectuer une opération copier/coller dans différents onglets et navigateurs. Vous ne pouvez copier/coller des activités que dans la même instance.
 * Vous ne pouvez pas copier/coller un événement si le parcours de destination comporte un événement utilisant un autre espace de noms.
-* Les activités collées peuvent référencer des données qui n’existent pas dans le parcours de destination, par exemple si vous copiez/collez des données dans différents sandbox. Recherchez toujours des erreurs et effectuez les ajustements nécessaires.
+* Les activités collées peuvent référencer des données qui n’existent pas dans le parcours de destination, par exemple si vous copiez/collez des activités dans différents sandboxes. Recherchez toujours des erreurs et effectuez les ajustements nécessaires.
 * Notez que vous ne pouvez pas annuler une action. Pour supprimer des activités collées, vous devez les sélectionner et les supprimer. Vous devez donc veiller, avant de les copier, à ne sélectionner que les activités dont vous avez besoin.
 * Vous pouvez copier des activités issues de n&#39;importe quel parcours, même celles qui sont en lecture seule.
 * Vous pouvez sélectionner n&#39;importe quelle activité, même celles qui ne sont pas liées. Les activités liées resteront liées après avoir été collées.

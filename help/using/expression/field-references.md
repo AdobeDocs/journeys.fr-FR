@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Références de champ
 description: En savoir plus sur les références de champ dans les expressions avancées
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '614'
+source-wordcount: '615'
 ht-degree: 100%
 ---
 # Références de champ {#concept_fkj_ll5_dgb}
@@ -34,7 +35,7 @@ ht-degree: 100%
 >_Cette documentation se rapporte aux anciens contenus de Journey Orchestration qui ont été remplacés par Journey Optimizer. Pour toute question concernant votre accès à Journey Orchestration ou Journey Optimizer, contactez votre équipe en charge des comptes._
 
 
-Il est possible d’associer une référence de champ à un événement ou à un groupe de champs. Les seules informations significatives sont le nom du champ et son chemin d’accès.
+Il est possible d’associer une référence de champ à un évènement ou à un groupe de champs. Les seules informations significatives sont le nom du champ et son chemin d’accès.
 
 Si vous utilisez des caractères spéciaux dans un champ, vous devez avoir recours à des guillemets doubles ou des guillemets simples. Voici les cas où les guillemets sont nécessaires :
 
@@ -54,9 +55,9 @@ Par exemple, si votre champ est _3h_ : _#{OpenWeather.weatherData.rain.&#39;3h&
 #{ExperiencePlatform.ProfileFieldGroup.profile.personalEmail.address}
 ```
 
-Dans l’expression, les champs d’événement sont référencés par « @ » et les champs de source de données par « # ».
+Dans l’expression, les champs d’évènement sont référencés par « @ » et les champs de source de données par « # ».
 
-Une couleur de syntaxe permet de distinguer visuellement les champs d’événements (vert) des groupes de champs (bleu).
+Une couleur de syntaxe permet de distinguer visuellement les champs d’évènements (vert) des groupes de champs (bleu).
 
 ## Valeurs par défaut des références de champ {#default-value}
 
@@ -124,17 +125,17 @@ Exemple :
 @{LobbyBeacon._experience.campaign.message.profile.pushNotificationTokens.all()
 ```
 
-## Référence à un champ défini dans un mapping
+## Référence à un champ défini dans une map
 
 ### Fonction `entry`
 
-Pour récupérer un élément dans un mapping, il faut utiliser la fonction d’entrée avec une clé donnée. Elle est par exemple utilisée lors de la définition de la clé d’un événement, selon l’espace de noms sélectionné. Voir Sélection de l’espace de noms. Pour plus d’informations, consultez [cette page](../event/selecting-the-namespace.md).
+Pour récupérer un élément dans une map, il faut utiliser la fonction entry avec une clé donnée. Elle est par exemple utilisée lors de la définition de la clé d’un évènement, selon l’espace de noms sélectionné. Voir Sélection de l’espace de noms. Pour plus d’informations, consultez [cette page](../event/selecting-the-namespace.md).
 
 ```json
 @{MyEvent.identityMap.entry('Email').first().id}
 ```
 
-Dans cette expression, nous obtenons l’entrée correspondant à la clé « E-mail » du champ « IdentityMap » d’un événement. L’entrée « E-mail » est une collection, dans laquelle nous obtenons l’« id » dans le premier élément en utilisant « first() ». Pour plus d’informations, consultez [cette page](../expression/collection-management-functions.md).
+Dans cette expression, nous obtenons l’entrée correspondant à la clé « E-mail » du champ « IdentityMap » d’un évènement. L’entrée « E-mail » est une collection, dans laquelle nous obtenons l’« id » dans le premier élément en utilisant « first() ». Pour plus d’informations, consultez [cette page](../expression/collection-management-functions.md).
 
 ### Fonction `firstEntryKey`
 

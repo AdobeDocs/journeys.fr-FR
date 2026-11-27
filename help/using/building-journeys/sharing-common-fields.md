@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Champs communs des événements journeysteps
 description: Champs communs des événements journeysteps
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 5cf8e6b5-2162-4aa3-b071-96ede31948e6
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '635'
+source-wordcount: '636'
 ht-degree: 100%
-
 ---
-
 # Champs communs des événements journeysteps {#sharing-common-fields}
 
 
@@ -32,7 +31,7 @@ Certains de ces champs ne sont disponibles que dans des modèles de traitement s
 
 ## entrance
 
-Indique si l’utilisateur est entré dans le parcours. S’il n’est pas présent, nous supposons que la valeur est false.
+Indique si l’utilisateur est entré dans le parcours. Si cette valeur est absente, elle est considérée comme étant fausse.
 
 Type : booléen
 
@@ -54,7 +53,7 @@ Type : booléen
 
 ## eventID
 
-ID de l’événement traité, pour le traitement de l’étape. Si l’événement est externe, la valeur est son eventId. Si l’événement est interne, la valeur est l’eventId interne (tel que scheduledNotificationReceived, executedAction, etc.).
+ID de l’événement traité, pour le traitement de l’étape. Si l’événement est externe, la valeur est son eventId. Si l’événement est interne, la valeur correspond à l’identifiant d’événement (eventId) interne, tel que scheduledNotificationReceived, executedAction, etc.
 
 Type : chaîne
 
@@ -91,7 +90,7 @@ Valeurs possibles :
 
 ## stepStatus
 
-Statut de l’étape, représentant l’état de l’étape, une fois son traitement terminé (et l’événement de l’étape déclenché).
+Statut de l’étape une fois son traitement terminé (et l’événement associé à cette étape déclenché).
 
 Type : chaîne
 
@@ -99,7 +98,7 @@ Le statut peut être :
 
 * terminée : l’étape n’a aucune transition et son traitement s’est terminé avec succès.
 * erreur : le traitement de l’étape a généré une erreur.
-* transitions : l’étape attend qu’un événement effectue une transition vers une autre étape.
+* transitions : l’étape attend qu’un événement se produise pour passer à une autre étape.
 * limitée : l’étape a échoué avec une erreur de limitation survenue pendant une action ou un enrichissement.
 * temporisation : l’étape a échoué avec une erreur de temporisation survenue pendant une action ou un enrichissement.
 * instanceTimedout : l’étape a arrêté son traitement, car l’instance a atteint son délai d’expiration.
@@ -136,7 +135,7 @@ Type : chaîne
 
 ## externalKey
 
-Clé externe extraite de l’événement pour le traiter.
+Clé externe extraite de l’événement afin de le traiter.
 
 Type : chaîne
 
@@ -198,7 +197,7 @@ Type : booléen
 
 ## batchExternalKey
 
-Clé externe pour un événement batch.
+Clé externe pour un événement par lots.
 
 Type : chaîne
 

@@ -7,9 +7,10 @@ exl-id: 717a927a-4357-4058-a626-1b69f4bb46bc
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Hérité" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '449'
+source-wordcount: '450'
 ht-degree: 100%
 ---
 # Envoyer un message à l’aide de Campaign v7/v8 {#campaign-classic-use-case}
@@ -23,9 +24,9 @@ ht-degree: 100%
 >_Cette documentation se rapporte aux anciens contenus de Journey Orchestration qui ont été remplacés par Journey Optimizer. Pour toute question concernant votre accès à Journey Orchestration ou Journey Optimizer, contactez votre équipe en charge des comptes._
 
 
-Ce cas pratique présente toutes les étapes nécessaires pour envoyer un e-mail à l&#39;aide de l&#39;intégration à Adobe Campaign Classic v7 et Adobe Campaign v8.
+Ce cas d’utilisation présente toutes les étapes nécessaires pour envoyer un e-mail à l’aide de l’intégration à Adobe Campaign Classic v7 et Adobe Campaign v8.
 
-Nous allons tout d&#39;abord créer un modèle d&#39;e-mail transactionnel dans Campaign. Ensuite, dans Journey Orchestration, nous allons créer l’événement, l’action et concevoir le parcours.
+Nous allons tout d&#39;abord créer un modèle d&#39;e-mail transactionnel dans Campaign. Ensuite, dans l’orchestration de parcours, nous allons créer l’événement, l’action et concevoir le parcours.
 
 Pour en savoir plus sur l&#39;intégration de Campaign, consultez les pages suivantes :
 
@@ -71,7 +72,7 @@ Votre instance Campaign doit être configurée pour cette intégration. La fonct
 
 * Pour le canal, vous devez saisir le type &quot;e-mail&quot;.
 * Pour eventType, utilisez le nom interne du type d&#39;événement créé précédemment.
-* L&#39;adresse e-mail est une variable. Vous pouvez donc saisir n&#39;importe quel libellé.
+* L’adresse e-mail sera une variable. Vous pouvez donc saisir n’importe quel libellé.
 * Sous ctx, les champs de personnalisation sont également des variables.
 
 **Journey Orchestration**
@@ -80,7 +81,7 @@ Votre instance Campaign doit être configurée pour cette intégration. La fonct
 
    ![](../assets/accintegration-uc-5.png)
 
-1. Vous devez ensuite créer, dans Journey Orchestration, une action correspondant à votre modèle Campaign. Dans le menu déroulant **Type d&#39;action**, sélectionnez **Adobe Campaign Classic**.
+1. Vous devez ensuite créer, dans Journey Orchestration, une action correspondant à votre modèle de campagne. Dans le menu déroulant **Type d&#39;action**, sélectionnez **Adobe Campaign Classic**.
 
    ![](../assets/accintegration-uc-6.png)
 
@@ -92,7 +93,7 @@ Votre instance Campaign doit être configurée pour cette intégration. La fonct
 
    ![](../assets/accintegration-uc-8.png)
 
-1. Créez maintenant un parcours et commencez par l&#39;événement précédemment créé.
+1. Créez maintenant un nouveau parcours et commencez par l’événement précédemment créé.
 
    ![](../assets/accintegration-uc-9.png)
 

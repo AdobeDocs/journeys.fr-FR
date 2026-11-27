@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
-title: Limites de Journey Orchestration
-description: En savoir plus sur les limites de Journey Orchestration
+title: Limitations de Journey Orchestration
+description: En savoir plus sur les limitations de Journey Orchestration
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '637'
+source-wordcount: '638'
 ht-degree: 100%
 ---
 # Limites {#limitations}
@@ -35,11 +36,11 @@ ht-degree: 100%
 
 
 
-Voici les limites liées à l’utilisation de Journey Orchestration.
+Voici les limitations liées à l’utilisation de Journey Orchestration.
 
 ## Mécanismes de sécurisation généraux des parcours {#journeys-guardrails-journeys}
 
-* Le nombre d’activités d’un parcours est désormais limité à 50. Le nombre d’activités s’affiche dans la section supérieure gauche de la zone de travail du parcours.
+* Un parcours ne peut pas comporter plus de 50 activités. Le nombre d’activités s’affiche dans la section supérieure gauche de la zone de travail du parcours.
 * Le nombre de **parcours actifs** dans une organisation est désormais limité à 100 par sandbox. Lorsque cette limite est atteinte, vous ne pouvez plus publier de nouveau parcours.
 
 ## Limitations des actions générales
@@ -72,7 +73,7 @@ Voici les limites liées à l’utilisation de Journey Orchestration.
  
 ## Limites des événements
 
-* En ce qui concerne les événements générés par le système, les données de diffusion en continu utilisées pour initier un parcours client doivent d’abord être configurées dans Journey Orchestration pour obtenir un identifiant d’orchestration unique. Cet identifiant d’orchestration doit être ajouté à la payload de diffusion en continu entrant dans Adobe Experience Platform. Cette limitation ne s’applique pas aux événements basés sur une règle.
+* En ce qui concerne les événements générés par le système, les données de diffusion en continu utilisées pour initier un parcours client doivent d’abord être configurées dans Journey Orchestration pour obtenir un identifiant d’orchestration unique. Cet identifiant d’orchestration doit être ajouté à la payload de streaming entrant dans Adobe Experience Platform. Cette limitation ne s’applique pas aux événements basés sur une règle.
  
 ## Limites des sources de données
 
@@ -80,7 +81,7 @@ Voici les limites liées à l’utilisation de Journey Orchestration.
 
 ## Parcours commençant en même temps qu&#39;une création de profil {#journeys-limitation-profile-creation}
 
-Un délai est associé à la création/la mise à jour de profils basés sur l’API dans Adobe Experience Platform. La cible de niveau de service (TSL) en termes de latence est d’atteindre moins de 1 minute entre l’ingestion et le profil unifié pour le 95e percentile des demandes, avec un volume de 20K demandes par seconde (DPS).
+Un délai est associé à la création/la mise à jour de profils basés sur l’API dans Adobe Experience Platform. La cible de niveau de service (SLT) en matière de latence est de moins de 1 minute entre l’ingestion et le profil unifié pour le 95e percentile des requêtes, à un volume de 20 000 requêtes par seconde (RPS).
 
 Si un parcours est déclenché simultanément à la création d’un profil et qu’il vérifie/récupère immédiatement des informations auprès du service de profil, il est possible qu&#39;il ne fonctionne pas correctement.
 

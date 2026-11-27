@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Configuration de la source de données
 description: Découvrez comment configurer la source de données pour le cas d’utilisation simple de parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,12 +19,12 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '199'
+source-wordcount: '200'
 ht-degree: 100%
 ---
-# Configuration de la source de données{#concept_ax3_bcy_w2b}
+# Configurer la source de données{#concept_ax3_bcy_w2b}
 
 
 >[!CAUTION]

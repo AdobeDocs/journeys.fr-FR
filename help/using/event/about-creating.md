@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Créer un événement
 description: Découvrez comment créer un événement
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,12 +19,12 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '624'
+source-wordcount: '625'
 ht-degree: 100%
 ---
-# Création d’un événement {#section_tbk_5qt_pgb}
+# Créer un événement {#section_tbk_5qt_pgb}
 
 
 >[!CAUTION]
@@ -72,7 +73,7 @@ Les principales étapes nécessaires pour configurer un nouvel événement sont 
 
    >[!NOTE]
    >
-   >L&#39;éditeur d&#39;expression avancé n&#39;est pas disponible lors de la définition de la **[!UICONTROL condition d&#39;identifiant d&#39;événement]**. Dans l&#39;éditeur d&#39;expression simple, tous les opérateurs ne sont pas disponibles ; ils dépendent du type de données. Par exemple, pour un type de chaîne de champ, vous pouvez utiliser « contient » ou « égal à ».
+   >L&#39;éditeur d&#39;expression avancé n&#39;est pas disponible lors de la définition de la **[!UICONTROL condition d&#39;identifiant d&#39;événement]**. Dans l&#39;éditeur d&#39;expression simple, tous les opérateurs ne sont pas disponibles ; ils dépendent du type de données. Par exemple, pour un champ de type chaîne, vous pouvez utiliser « contient » ou « égal à ».
 
 1. Ajoutez un espace de noms. Cette étape est facultative, mais recommandée. En effet, l&#39;ajout d&#39;un espace de noms permet d&#39;exploiter les informations stockées dans le service de profil client en temps réel. Il définit le type de clé dont dispose l&#39;événement. Consultez [cette page](../event/selecting-the-namespace.md).
 1. Définissez la clé : effectuez votre choix parmi vos champs de payload ou définissez une formule pour identifier la personne associée à l&#39;événement. Cette clé est configurée automatiquement (mais peut toujours être modifiée) si vous sélectionnez un espace de noms. En effet, [!DNL Journey Orchestration] sélectionne la clé qui doit correspondre à l’espace de noms ; par exemple, si vous sélectionnez un espace de noms d’email, la clé d’email est sélectionnée. Consultez [cette page](../event/defining-the-event-key.md).
@@ -80,4 +81,4 @@ Les principales étapes nécessaires pour configurer un nouvel événement sont 
 
    ![](../assets/journey7.png)
 
-   L&#39;événement est maintenant configuré et prêt à être déposé dans un parcours. Des étapes de configuration supplémentaires sont requises pour la réception d&#39;événements. Consultez [cette page](../event/additional-steps-to-send-events-to-journey-orchestration.md).
+   L’événement est maintenant configuré et prêt à être ajouté à un parcours. Des étapes de configuration supplémentaires sont requises pour la réception d&#39;événements. Consultez [cette page](../event/additional-steps-to-send-events-to-journey-orchestration.md).

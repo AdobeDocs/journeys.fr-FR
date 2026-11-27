@@ -2,6 +2,7 @@
 product: adobe campaign
 title: split
 description: En savoir plus sur la fonction split
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,14 +19,14 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '64'
+source-wordcount: '65'
 ht-degree: 100%
 ---
 # split {#split}
 
-Partage la première chaîne d’arguments avec une chaîne de séparateur (deuxième chaîne d’arguments, qui peut être une expression régulière) pour produire une liste de chaînes (jetons).
+Divise la première chaîne d’arguments à l’aide d’une chaîne de séparation (deuxième chaîne d’arguments, qui peut être une expression régulière) pour produire une liste de chaînes (jetons).
 
 ## Catégorie
 
@@ -46,7 +47,7 @@ Chaîne
 
 `split(<input string>, <separator string>)`
 
-Renvoie une fonction listString.
+Renvoie une listString.
 
 ## Exemple
 

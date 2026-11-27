@@ -3,6 +3,7 @@ product: adobe campaign
 title: Description de l’API de limitation
 description: En savoir plus sur l’API de limitation.
 products: journeys
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '639'
+source-wordcount: '640'
 ht-degree: 100%
 ---
 
@@ -79,7 +80,7 @@ Voici la structure de base d’une configuration de point d’entrée :
 >
 >Le paramètre **maxHttpConnections** est facultatif. Il vous permet de limiter le nombre de connexions que Journey Optimizer va ouvrir au système externe.
 >
->La valeur maximale pouvant être définie est de 400. Si rien n’est spécifié, le système peut s’ouvrir à plusieurs milliers de connexions en fonction de l’échelle dynamique du système.
+>La valeur maximale pouvant être définie est de 400. Si rien n’est spécifié, le système peut ouvrir jusqu’à plusieurs milliers de connexions, en fonction de sa mise à l’échelle dynamique.
 
 ### Exemple :
 
@@ -102,7 +103,7 @@ Voici la structure de base d’une configuration de point d’entrée :
 }
 ```
 
-## Avertissement et erreurs
+## Avertissements et erreurs
 
 Lorsqu’une méthode **canDeploy** est appelée, le processus valide la configuration et renvoie le statut de validation identifié par son identifiant unique, au choix :
 
@@ -165,7 +166,7 @@ Cas d’utilisation n°3 : **annulation du déploiement et suppression d’une 
 
 Cas d’utilisation n°4 : **suppression d’une configuration de limitation déployée**
 
-En un seul appel d’API, vous pouvez annuler le déploiement et supprimer la configuration à l’aide du paramètre forceDelete.
+En un seul appel API, vous pouvez annuler le déploiement et supprimer la configuration à l’aide du paramètre forceDelete.
 1. list
 1. delete, avec le paramètre forceDelete
 

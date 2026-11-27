@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Événements de qualification de segment
 description: En savoir plus sur les événements de qualification de segment
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: e8e54dbd-8178-4c70-907c-68eb4dc54da7
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '887'
+source-wordcount: '888'
 ht-degree: 100%
 ---
 # Événements de qualification de segment {#segment-qualification}
@@ -71,7 +72,7 @@ Il est possible de positionner ce type d’événement dès la première étape,
 La payload contient les informations contextuelles suivantes, utilisables dans des conditions et des actions :
 
 * le comportement (entrée, sortie)
-* l’horodatage de la qualification
+* la date et heure de la qualification
 * l’identifiant de segment
 
 Lorsque vous utilisez l’éditeur d’expression dans une condition ou une action qui suit une activité **[!UICONTROL Qualification de segment]**, vous avez accès au nœud **[!UICONTROL SegmentQualification]**. Vous pouvez choisir entre **[!UICONTROL l’heure de la dernière qualification]** et le **[!UICONTROL statut]** (entrée ou sortie).
@@ -90,9 +91,9 @@ La vitesse de réception de ces informations est élevée. Les mesures effectué
 
 ### Segments par lot{#batch-speed-segment-qualification}
 
-Lorsque vous utilisez la qualification de segment pour un segment par lot, notez qu’un pic d’entrée se produit au moment du calcul quotidien. La taille du pic dépend du nombre de particuliers qui rejoignent (ou quittent) le segment quotidiennement.
+Lorsque vous utilisez la qualification de segment pour un segment par lot, notez qu’un pic d’entrée se produit au moment du calcul quotidien. La taille du pic dépend du nombre de personnes qui rejoignent (ou quittent) le segment quotidiennement.
 
-De plus, si le segment par lot est créé et utilisé immédiatement dans un parcours, le premier lot de calculs peut faire qu’un très grand nombre de p rejoignent le parcours.
+De plus, si le segment par lot est créé et utilisé immédiatement dans un parcours, le premier lot de calculs peut faire qu’un très grand nombre de personnes rejoignent le parcours.
 
 ### Segments en flux continu{#streamed-speed-segment-qualification}
 

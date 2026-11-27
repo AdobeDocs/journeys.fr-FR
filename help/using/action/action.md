@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: À propos des actions
-description: Découvrir comment configurer une action
+description: Découvrez comment configurer une action
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '343'
+source-wordcount: '344'
 ht-degree: 100%
 ---
 # À propos des actions {#about_actions}
@@ -55,7 +56,7 @@ Pour afficher la liste des actions ou configurer une nouvelle action, cliquez su
 
 ![](../assets/custom1.png)
 
-Si vous disposez d’Adobe Campaign Standard, vous devez configurer l’action d’usine pour pouvoir envoyer des e-mails, des notifications Push et des SMS à l’aide des fonctionnalités de message transactionnel de cette plateforme. Voir [cette page](../action/working-with-adobe-campaign.md).
+Si vous disposez d’Adobe Campaign Standard, vous devez configurer l’action prête à l’emploi pour pouvoir envoyer des e-mails, des notifications Push et des SMS à l’aide des fonctionnalités de messages transactionnels de cette plateforme. Voir [cette page](../action/working-with-adobe-campaign.md).
 
 Si vous disposez d’Adobe Campaign v7 ou v8, une intégration est disponible sur demande. Voir [cette page](../action/acc-action.md).
 

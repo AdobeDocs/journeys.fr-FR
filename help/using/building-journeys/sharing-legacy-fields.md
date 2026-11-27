@@ -1,19 +1,18 @@
 ---
-title: liste des champs d’événement d’étape
+title: liste des champs d’évènement d’étape
 description: champs hérités
+badge: label="Hérité" type="Informative"
 feature: Journeys
 topic: Content Management
 role: User
 level: Intermediate
 exl-id: c3667870-4aa5-4693-b6b7-ef2a3de8658e
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
-workflow-type: ht
-source-wordcount: '91'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '100'
 ht-degree: 100%
-
 ---
-
-# À propos des champs hérités {#sharing-legacy-fields}
+# À propos des champs anciens {#sharing-legacy-fields}
 
 
 >[!CAUTION]
@@ -29,5 +28,5 @@ Cette catégorie contient les champs d’événement d’étape d’origine. Ces
 * [Champs communs des événements journeySteps](../building-journeys/sharing-common-fields.md)
 * [Champs d’exécution d’action des événements journeyStep](../building-journeys/sharing-execution-fields.md)
 * [Champs de récupération des données des événements journeyStep](../building-journeys/sharing-fetch-fields.md)
-* [Champs d’identité des événements journeyStep](../building-journeys/sharing-identity-fields.md)
+* [Champs d’identité des évènements journeyStep](../building-journeys/sharing-identity-fields.md)
 * [Champs du parcours](../building-journeys/sharing-journey-fields.md)

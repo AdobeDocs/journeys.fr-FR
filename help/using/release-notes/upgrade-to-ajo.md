@@ -6,12 +6,13 @@ exl-id: 887fd3bb-bcd3-4a6d-9817-43049c51ecba
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Hérité" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '772'
+source-wordcount: '773'
 ht-degree: 95%
 ---
-# Mettre à niveau votre environnement Journey Orchestration vers Adobe Journey Optimizer{#ugrade-ajo}
+# Mettre à niveau votre environnement d’orchestration de parcours vers Adobe Journey Optimizer{#ugrade-ajo}
 
 ## Qu&#39;est-ce qu’Adobe Journey Optimizer ?
 
@@ -19,7 +20,7 @@ Adobe Journey Optimizer est une application agile et évolutive qui s’appuie s
 
 ## Présentation de Journey Orchestration
 
-Journey Orchestration est un service basé sur Adobe Experience Platform qui vous permet de personnaliser les parcours individuels de chaque client en fonction de son comportement et de ses préférences passés. Journey Orchestration est le précurseur de l’application Journey Optimizer.
+L’orchestration de parcours est un service basé sur Adobe Experience Platform qui vous permet de personnaliser les parcours individuels de chaque cliente et client en fonction de son comportement et de ses préférences passés. Journey Orchestration est le précurseur de l’application Journey Optimizer.
 
 ## Pourquoi devrais-je migrer vers Adobe Journey Optimizer ?
 
@@ -49,7 +50,7 @@ Journey Orchestration est un service basé sur Adobe Experience Platform qui vou
 </tr>
 </table>
 
-Toute évolution visant à améliorer l’expérience de création de rapports ou à l’enrichir à la suite de nouvelles versions de fonctionnalités n’est disponible que dans la nouvelle interface de création de rapports. Commencez à l’utiliser pour obtenir une expérience Adobe Journey Optimizer plus complète.
+Toute évolution visant à améliorer l’expérience de reporting ou à l’enrichir à la suite de nouvelles versions de fonctionnalités n’est disponible que dans la nouvelle interface de reporting. Commencez à l’utiliser pour obtenir une expérience Adobe Journey Optimizer plus complète.
 
 Profitez des autres **fonctionnalités Adobe Journey Optimizer** actuelles ainsi que des nouvelles, telles que Contrôle d’accès au niveau du champ et Contrôle d’accès au niveau de l’objet. Veuillez contacter votre équipe de compte pour obtenir plus d’informations.
 
@@ -62,11 +63,11 @@ Profitez des autres **fonctionnalités Adobe Journey Optimizer** actuelles ainsi
 
 ## Questions fréquentes
 
-### Dois-je prévoir quoi que ce soit pour passer de Journey Orchestration à Adobe Journey Optimizer ?
+### Dois-je prévoir quoi que ce soit pour passer de l’orchestration de parcours à Adobe Journey Optimizer ?
 
 Non, il n’y a pas de migration, pas de travail nécessaire de votre part, pas de temps d’arrêt et pas d’investissement supplémentaire. Vous n’avez qu’à mettre à jour votre accord avec Adobe et nous faisons le reste. Veuillez contacter votre représentant de compte pour obtenir des instructions sur la manière d’initier ce processus.
 
-### Vais-je vais perdre quelque chose après le changement ?
+### Vais-je perdre quelque chose après le changement ?
 
 Non, vous conserverez tous vos objets Journey Orchestration et Adobe Experience Platform existants : schémas, jeux de données, parcours, événements, sources de données, actions. Rien ne sera perdu, tous les parcours actifs continueront à fonctionner sans interruption.
 
@@ -87,11 +88,11 @@ Non, vous conserverez tous vos objets Journey Orchestration et Adobe Experience 
 
 Oui, c’est normal. Il se peut que l’élément Journey Orchestration s’affiche encore quelques jours après la mise à niveau. Utilisez Journey Optimizer.
 
-### Que se passe-t-il si j’utilise Journey Orchestration avec Adobe Campaign Standard aujourd’hui ?
+### Que se passe-t-il si j’utilise l’orchestration de parcours avec Adobe Campaign Standard aujourd’hui ?
 
 En passant à Adobe Journey Optimizer, vous pourrez toujours utiliser l’intégration entre les parcours et Adobe Campaign Standard en concevant votre parcours client dans Adobe Journey Optimizer et en laissant Adobe Campaign Standard envoyer la diffusion.
 
-Cependant, en raison du fonctionnement de la pile de rapports Adobe Journey Optimizer, la création de rapports ne combinera pas les données des parcours et de Campaign Standard. Les informations sur les parcours seront disponibles dans les rapports Adobe Journey Optimizer et les informations de diffusion dans Adobe Campaign Standard. Une configuration d’Experience Platform peut être effectuée pour ramener les données Adobe Campaign Standard dans Adobe Experience Platform, afin qu’elles soient disponibles pour Customer Journey Analytics ([en savoir plus](https://business.adobe.com/fr/products/experience-platform/customer-journey-analytics.html)) ou d’autres outils de création de rapports tiers tels que Tableau ou PowerBI.
+Cependant, en raison du fonctionnement de la pile de rapports Adobe Journey Optimizer, le reporting ne combinera pas les données des parcours et de Campaign Standard. Les informations sur les parcours seront disponibles dans les rapports Adobe Journey Optimizer et les informations de diffusion dans Adobe Campaign Standard. Une configuration d’Experience Platform peut être effectuée pour ramener les données Adobe Campaign Standard dans Adobe Experience Platform, afin qu’elles soient disponibles pour Customer Journey Analytics ([en savoir plus](https://business.adobe.com/fr/products/experience-platform/customer-journey-analytics.html)) ou d’autres outils de création de rapports tiers tels que Tableau ou PowerBI.
 
 Les rapports Adobe Journey Optimizer fonctionnent mieux lorsque vous utilisez les fonctionnalités de messagerie prêtes à l’emploi d’Adobe Journey Optimizer (disponibles dans les offres Adobe Journey Optimizer dédiées). Pour plus d&#39;informations sur la création de messages dans la zone de travail de parcours, référez-vous à cette [page](https://experienceleague.adobe.com/docs/journey-optimizer/using/messages/messages-in-journeys.html?lang=fr).
 

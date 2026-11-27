@@ -2,13 +2,14 @@
 product: adobe campaign
 title: À propos de la création de parcours
 description: En tant qu’utilisateur professionnel ou utilisatrice professionnelle, apprenez à combiner des activités d’événement, d’orchestration et d’action afin de créer un parcours.
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 540b5142-9323-4cc1-9b5a-3fa20a5945bf
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '624'
+source-wordcount: '625'
 ht-degree: 100%
 ---
 # Création d’un parcours {#concept_gq5_sqt_52b}

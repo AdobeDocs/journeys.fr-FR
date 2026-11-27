@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Mettre à jour le profil
 description: Mettre à jour le profil
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: eaf2c795-0920-4b9c-9f06-801e43c1844b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '400'
+source-wordcount: '401'
 ht-degree: 100%
 ---
 # Mettre à jour le profil {#update-profile}
@@ -36,7 +37,7 @@ L&#39;activité d&#39;action **[!UICONTROL Mettre à jour le profil]** vous perm
 
 ## Utilisation de la mise à jour du profil
 
-1. Concevez votre parcours en commençant par un événement. Consultez cette [section](../building-journeys/journey.md).
+1. Concevez votre parcours en commençant par un évènement. Consultez cette [section](../building-journeys/journey.md).
 
 1. Dans la section **Action** de la palette, déposez l&#39;activité **Mettre à jour le profil** sur la zone de travail.
 

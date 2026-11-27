@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Configuration d’URL
 description: En savoir plus sur la configuration d’URL
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '404'
+source-wordcount: '405'
 ht-degree: 100%
 ---
 # Configuration d’URL {#concept_gbg_1f1_2gb}
@@ -61,7 +62,7 @@ Lors de la configuration d&#39;une action personnalisée, vous devez définir le
    1. Saisissez la clé du champ d’en-tête.
    1. Pour définir une valeur dynamique pour la paire clé-valeur, sélectionnez **[!UICONTROL Variable]**. Sinon, sélectionnez **[!UICONTROL Constante]**.
 
-      Par exemple, pour un horodatage, vous pouvez définir une valeur dynamique.
+      Par exemple, pour une date et heure, vous pouvez définir une valeur dynamique.
 
    1. Si vous avez sélectionné **[!UICONTROL Constante]**, saisissez la valeur constante.
 

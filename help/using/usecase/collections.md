@@ -7,9 +7,10 @@ exl-id: 9ed62a74-3c51-4f15-af8a-d530ddf80b51
 product_v2:
   - id: cf67d108-ecf9-4fde-af49-3a3c39083bc8
     internal-label: Journey Orchestration
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+badge: label="Hérité" type="Informative"
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '481'
+source-wordcount: '482'
 ht-degree: 100%
 ---
 # Transmettre des collections de manière dynamique à l’aide d’actions personnalisées{#passing-collection}
@@ -147,7 +148,7 @@ Pour le champ de tableau, vous pouvez également utiliser l’éditeur d’expre
 
 ## Cas particuliers{#examples}
 
-Pour les types et les tableaux de tableaux hétérogènes, le tableau est défini avec le type listAny. Vous pouvez uniquement mapper des éléments individuels, mais ne pouvez pas modifier le tableau en variable.
+Pour les types et les tableaux de tableaux hétérogènes, le tableau est défini avec le type listAny. Vous pouvez uniquement mapper des éléments individuels, mais vous ne pouvez pas définir le tableau comme variable.
 
 ![](../assets/uc-collection-heterogeneous.png)
 

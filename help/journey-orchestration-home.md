@@ -3,6 +3,7 @@ keywords: Parcours;accueil;rubriques populaires
 product: adobe campaign
 title: Documentation du produit Journey Orchestration
 description: Consultez notre Guide d’Adobe Journey Orchestration pour obtenir des instructions pratiques et simples sur l’implémentation et la création de parcours.
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -19,12 +20,12 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '270'
+source-wordcount: '271'
 ht-degree: 100%
 ---
-# Guide de Journey Orchestration {#journeys-documentation}
+# Guide d’orchestration de parcours {#journeys-documentation}
 
 >[!CAUTION]
 >
@@ -36,7 +37,7 @@ ht-degree: 100%
 ## Commencer
 
 * **[Présentation de Journey Orchestration](using/about/about-journey-orchestration.md)**<br/>
-En savoir plus sur Journey Orchestration.
+En savoir plus sur l’orchestration de parcours.
 
 * **[Créer votre premier parcours](using/about/get-started.md)**<br/>
 Découvrez les étapes principales pour configurer Journey Orchestration et créer votre premier parcours.
@@ -90,7 +91,7 @@ Découvrez les détails des dernières versions.
 * [Documentation Experience Platform](https://www.adobe.com/fr/experience-platform/documentation-and-developer-resources.html)
 * [Documentation sur le profil client en temps réel](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html?lang=fr)
 * [Définition de champs XDM Experience Cloud](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=fr)
-* [Documentation sur le service Espace de noms d’identité](https://experienceleague.adobe.com/docs/experience-platform/identity/home.html?lang=fr)
+* [Documentation sur l’Espace de noms d’identité](https://experienceleague.adobe.com/docs/experience-platform/identity/home.html?lang=fr)
 * [API d’ingestion en streaming](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/overview.html?lang=fr)
 * [Documentation sur la messagerie transactionnelle de Campaign Standard](https://experienceleague.adobe.com/docs/campaign-standard/using/communication-channels/transactional-messaging/getting-started-with-transactional-msg.html?lang=fr)
 

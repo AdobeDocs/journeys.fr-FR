@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Source de données Adobe Experience Platform
 description: Découvrez comment configurer la source de données Adobe Experience Platform
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '426'
+source-wordcount: '427'
 ht-degree: 100%
 ---
 # Source de données Adobe Experience Platform {#concept_zrb_nqt_52b}
@@ -38,9 +39,9 @@ La source de données Adobe Experience Platform définit la connexion au servi
 
 >[!NOTE]
 >
->Vous pouvez récupérer les 1 000 derniers événements d’expérience créés il y a moins d’un an.
+>Vous pouvez récupérer les 1 000 derniers évènements d’expérience créés il y a moins d’un an.
 
-Pour autoriser la connexion au service de profil client en temps réel, nous devons utiliser une clé afin d’identifier une personne, ainsi qu’un espace de noms qui contextualise la clé. Par conséquent, vous ne pouvez utiliser cette source de données que si vos parcours commencent par un événement contenant une clé et un espace de noms. Consultez [cette page](../building-journeys/journey.md).
+Pour autoriser la connexion au service de profil client en temps réel, nous devons utiliser une clé afin d’identifier une personne, ainsi qu’un espace de noms qui contextualise la clé. Par conséquent, vous ne pouvez utiliser cette source de données que si vos parcours commencent par un évènement contenant une clé et un espace de noms. Consultez [cette page](../building-journeys/journey.md).
 
 Vous pouvez modifier le groupe de champs préconfiguré nommé « ProfileFieldGroup », en ajouter de nouveaux et supprimer ceux qui ne sont pas utilisés dans les parcours actifs ou dans un état de brouillon. Consultez [cette page](../datasource/field-groups.md).
 

@@ -2,13 +2,14 @@
 product: adobe campaign
 title: Versions de parcours
 description: En savoir plus sur les versions de parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 554d1f60-5d46-4e75-afcb-8209b127c4cd
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '302'
+source-wordcount: '303'
 ht-degree: 100%
 ---
 # Versions de parcours{#concept_ldc_k55_zgb}
@@ -38,13 +39,13 @@ Si vous devez apporter des modifications à un parcours actif, vous devez en cr�
 
    >[!NOTE]
    >
-   >Vous ne pouvez créer une version qu&#39;à partir de la dernière version d&#39;un parcours.
+   >Vous ne pouvez créer une nouvelle version qu’à partir de la dernière version d’un parcours.
 
 1. Apportez vos modifications, cliquez sur **[!UICONTROL Publier]** et confirmez.
 
    ![](../assets/journeyversions3.png)
 
-Dès la publication du parcours, les personnes vont accéder à la dernière version du parcours. Les clients qui ont déjà accédé à une version antérieure y restent jusqu&#39;à la fin du parcours. Si celles-ci entrent à nouveau dans le même parcours par la suite, elles accéderont à la dernière version.
+Dès la publication du parcours, les personnes vont accéder à la dernière version du parcours. Les personnes qui ont déjà accédé à une version antérieure y restent jusqu’à la fin du parcours. Si celles-ci entrent à nouveau dans le même parcours par la suite, elles accéderont à la dernière version.
 
 Les versions de parcours peuvent être arrêtées individuellement. Toutes les versions de parcours portent le même nom.
 

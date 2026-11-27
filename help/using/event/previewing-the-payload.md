@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Prévisualisation du payload
 description: Découvrez comment prévisualiser la payload
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '170'
+source-wordcount: '171'
 ht-degree: 100%
 ---
 # Prévisualisation du payload {#concept_jgf_4yk_4fb}
@@ -38,7 +39,7 @@ Cet aperçu vous permet de valider la définition de la payload.
 
 >[!NOTE]
 >
->Pour les événements générés par le système, lorsque vous créez un événement, enregistrez-le et rouvrez-le avant d&#39;afficher la prévisualisation de la payload. Cette étape est nécessaire pour générer un identifiant d&#39;événement dans la payload.
+>Pour les événements générés par le système, lorsque vous créez un événement, enregistrez-le et rouvrez-le avant d’afficher la prévisualisation de la payload. Cette étape est nécessaire pour générer un identifiant d’événement dans la payload.
 
 1. Cliquez sur l&#39;icône **[!UICONTROL Afficher la payload]** pour prévisualiser la payload attendue par le système.
 
@@ -48,6 +49,6 @@ Cet aperçu vous permet de valider la définition de la payload.
 
    ![](../assets/journey14.png)
 
-1. Vérifiez l&#39;aperçu pour valider la définition de la payload.
+1. Vérifiez l’aperçu pour valider la définition de la payload.
 
 1. Vous pouvez ensuite partager l&#39;aperçu de la payload avec la personne responsable de l&#39;envoi de l&#39;événement. Cette payload peut l’aider à concevoir la configuration d’un envoi d’événement vers [!DNL Journey Orchestration]. Consultez [cette page](../event/additional-steps-to-send-events-to-journey-orchestration.md).

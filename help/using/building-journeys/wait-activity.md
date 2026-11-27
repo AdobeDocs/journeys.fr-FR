@@ -2,17 +2,16 @@
 product: adobe campaign
 title: Activité Attente
 description: En savoir plus sur l'activité d'attente
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: 819ff3c3-0e3e-4d86-b5d2-10c5b10d19e6
-source-git-commit: 58514d6757f9705f5baa71cfbbe0bdfe65c8e16c
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '426'
+source-wordcount: '427'
 ht-degree: 100%
-
 ---
-
 # Activité Attente{#section_rlm_nft_dgb}
 
 
@@ -31,9 +30,9 @@ Si vous souhaitez observer un temps d&#39;attente avant d&#39;exécuter l&#39;ac
 * [Personnalisé](#custom)
   <!--* [Email send time optimization](#email_send_time_optimization)-->
 
-## À propos de l&#39;activité d&#39;attente{#about_wait}
+## À propos de l’activité d’attente{#about_wait}
 
-Voici comment les attentes sont classées par priorité lorsque vous en utilisez plusieurs en parallèle. Si les attentes présentent la même configuration temporelle et une condition différente, mais superposée, celle qui est placée au-dessus est prioritaire. Supposons, par exemple, que la condition de la première attente soit « être une femme » et que la condition de la deuxième attente en parallèle est « être VIP ». La première activité d’attente sera prioritaire.
+Voici comment les attentes sont classées par priorité lorsque vous en utilisez plusieurs en parallèle. Si les attentes présentent la même configuration temporelle et une condition différente, mais superposée, celle qui est placée au-dessus est prioritaire. Supposons, par exemple, que la condition de la première attente soit « être une femme » et que celle de la deuxième attente en parallèle soit « être VIP ». La première activité d’attente sera prioritaire.
 
 Notez également que si deux attentes différentes s&#39;exécutent en parallèle, celle qui se produit en premier est prioritaire, quelle que soit sa position verticale. Par exemple, si une attente d&#39;une heure est placée au-dessus et une attente de 30 minutes en dessous, cette dernière est traitée après 30 minutes.
 
@@ -51,7 +50,7 @@ Sélectionnez la durée d&#39;attente avant l&#39;exécution de l&#39;activité 
 
 ## Attente personnalisée{#custom}
 
-Cette option vous permet de définir une date personnalisée (le 12 juillet 2020 à 17 heures, par exemple) à l&#39;aide d&#39;une expression avancée basée sur un champ provenant d&#39;un événement ou d&#39;une source de données. Elle ne vous permet pas de définir une durée personnalisée ; 7 jours, par exemple. L&#39;expression figurant dans l&#39;éditeur d&#39;expression doit fournir un format dateTimeOnly. Voir [cette page](../expression/expressionadvanced.md). Pour plus d&#39;informations sur le format dateTimeOnly, voir [cette page](../expression/data-types.md).
+Cette option vous permet de définir une date personnalisée (le 12 juillet 2020 à 17 h, par exemple) à l’aide d’une expression avancée basée sur un champ provenant d’un événement ou d’une source de données. Elle ne vous permet pas de définir une durée personnalisée ; 7 jours, par exemple. L’expression figurant dans l’éditeur d’expression doit fournir une valeur au format dateTimeOnly. Voir [cette page](../expression/expressionadvanced.md). Pour plus d&#39;informations sur le format dateTimeOnly, voir [cette page](../expression/data-types.md).
 
 >[!NOTE]
 >

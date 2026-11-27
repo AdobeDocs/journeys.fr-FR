@@ -2,17 +2,16 @@
 product: adobe campaign
 title: distinct
 description: En savoir plus sur la fonction distinct
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
 exl-id: 034e4d77-2f0e-4117-9fd4-b9e35ef71a39
-source-git-commit: d3de66b9b28efa2636f5c0fd5a0d7ccb6132dbdd
-workflow-type: ht
-source-wordcount: '151'
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
+workflow-type: tm+mt
+source-wordcount: '152'
 ht-degree: 100%
-
 ---
-
 # distinct {#distinct}
 
 Renvoie les valeurs ou objets distincts d’une liste donnée. Les entrées « null » sont ignorées.
@@ -30,7 +29,7 @@ Liste
 | Paramètre | Type | Description |
 |-----------|------------------|------------------|
 | listToProcess | listString, listBoolean, listInteger, listDecimal, listDuration, listDateTime, listDateTimeOnly, listDateOnly, or listObject | Liste à traiter. Pour listObject, il doit s’agir d’une référence de champ. |
-| keyAttributeName | Chaîne | Ce paramètre est facultatif et uniquement pour listObject. Si le paramètre n’est pas fourni, un objet est considéré comme dupliqué si tous les attributs ont les mêmes valeurs. Dans le cas contraire, un objet est considéré comme dupliqué si l’attribut donné a la même valeur. |
+| keyAttributeName | Chaîne | Ce paramètre est facultatif et s’applique uniquement à listObject. Si le paramètre n’est pas fourni, un objet est considéré comme dupliqué si tous les attributs ont les mêmes valeurs. Dans le cas contraire, un objet est considéré comme dupliqué si l’attribut donné a la même valeur. |
 
 ## Signatures et types renvoyés
 

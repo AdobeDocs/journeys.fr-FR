@@ -1,18 +1,17 @@
 ---
 product: adobe campaign
 title: Créer le parcours - Avancé
-description: Découvrez comment créer un cas d’utilisation avancé de parcours
+description: Découvrez comment créer le parcours du cas d’utilisation avancé
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
 exl-id: cca6ed3c-e151-4494-9e2d-9ed504bfc54b
-source-git-commit: 69471a36b113e04a7bb0953a90977ad4020299e4
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '978'
+source-wordcount: '979'
 ht-degree: 100%
-
 ---
-
 # Création du parcours {#concept_owm_kdy_w2b}
 
 
@@ -56,7 +55,7 @@ Pour plus d’informations sur la création d’un parcours, consultez [cette pa
 
    ![](../assets/journeyuc2_14.png)
 
-1. Sélectionnez le type **[!UICONTROL Condition de source de données]**, puis cliquez dans le champ **[!UICONTROL Expression]**. Il est également possible de définir un libellé de condition qui apparaîtra sur la flèche, dans la zone de travail. Dans notre exemple, nous remplaçons « Condition 1 » par « Loyalty member » (membre du programme de fidélité).
+1. Sélectionnez le type **[!UICONTROL Condition de source de données]**, puis cliquez dans le champ **[!UICONTROL Expression]**. Il est également possible de définir un libellé de condition qui apparaîtra sur la flèche, dans la zone de travail. Dans notre exemple, nous remplaçons « Condition 1 » par « Loyalty member ».
 
    ![](../assets/journeyuc2_15.png)
 
@@ -72,7 +71,7 @@ Pour plus d’informations sur la création d’un parcours, consultez [cette pa
 
    ![](../assets/journeyuc2_30.png)
 
-1. Cliquez sur le bouton **[!UICONTROL Ajouter un chemin]** et créez un second chemin pour les clients qui n’ont pas été contactés au cours des dernières 24 heures et qui ne sont pas membres du programme de fidélité. Appelez le chemin « Not loyalty member » (n’est pas membre du programme de fidélité). La syntaxe de l’expression est la suivante :
+1. Cliquez sur le bouton **[!UICONTROL Ajouter un chemin]** et créez un second chemin pour les clients qui n’ont pas été contactés au cours des dernières 24 heures et qui ne sont pas membres du programme de fidélité. Nommez le chemin « Not loyalty member ». La syntaxe de l’expression est la suivante :
 
    ```
    count(#{ExperiencePlatformDataSource.MarltonExperience.experienceevent.all(
@@ -177,7 +176,7 @@ Après la condition, deux chemins sont créés :
 
 1. Ajoutez une activité **[!UICONTROL Fin]**.
 
-Cliquez sur le bouton **[!UICONTROL Test]** et testez votre parcours. En cas d’erreur, désactivez le mode test, modifiez votre parcours et lancez un nouveau test. Consultez [cette page](../building-journeys/testing-the-journey.md) pour plus d’informations sur le mode test.
+Cliquez sur le bouton **[!UICONTROL Test]** et testez votre parcours. En cas d’erreur, désactivez le mode test, modifiez votre parcours et testez-le à nouveau. Consultez [cette page](../building-journeys/testing-the-journey.md) pour plus d’informations sur le mode test.
 
 ![](../assets/journeyuc2_32bis.png)
 

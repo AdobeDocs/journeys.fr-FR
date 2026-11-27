@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Mises à jour de la documentation
 description: En savoir plus sur les mises à jour de la documentation
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Beginner
@@ -19,9 +20,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1012'
+source-wordcount: '1013'
 ht-degree: 100%
 ---
 # Mises à jour de la documentation
@@ -72,18 +73,18 @@ Vous pouvez également consulter les [notes de mise à jour](../release-notes/re
 
 ## Octobre 2020 {#october-2020}
 
-* Ajout d’informations sur la façon de configurer un délai d’expiration pour un événement. [En savoir plus](../building-journeys/event-activities.md#listening-to-events-during-a-specific-time).
+* Ajout d’informations sur la façon de configurer un délai d’expiration pour un événement [En savoir plus](../building-journeys/event-activities.md#listening-to-events-during-a-specific-time).
 
 ## Septembre 2020 {#september-2020}
 
 * Mise à jour de la section de description de l’interface pour prendre en compte le nouveau menu **Tout sélecteur**. [En savoir plus](../about/user-interface.md)
-* Ajout d’une note sur les nouvelles versions des parcours basés sur les segments qui ne sont pas récurrents.
+* Ajout d’une note sur les nouvelles versions non récurrentes des parcours basés sur les segments
 
 ## Août 2020 {#august-2020}
 
 * Ajout d’informations sur le tri et la sélection des colonnes à afficher dans la liste des segments. [En savoir plus](../building-journeys/segment-qualification-events.md)
 * Ajout d’informations sur la copie du nom et de l’identifiant d’un segment après sa sélection. [En savoir plus](../building-journeys/segment-qualification-events.md)
-* Harmonisation des occurrences d’Experience Platform dans les différentes pages.
+* Harmonisation des occurrences d’Experience Platform dans les différentes pages
 
 ## Juillet 2020 {#july-2020}
 

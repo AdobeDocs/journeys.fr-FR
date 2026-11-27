@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: À propos du cas d’utilisation avancé
-description: En savoir plus sur le cas d’utilisation avancé de parcours
+description: En savoir plus sur le cas d’utilisation avancé du parcours
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '482'
+source-wordcount: '483'
 ht-degree: 100%
 ---
 # À propos du cas d’utilisation avancé{#concept_vzy_ncy_w2b}
@@ -62,8 +63,8 @@ Dans ce cas pratique, nous devrons créer deux événements (voir [cette page](.
 
 Nous devrons configurer une connexion à deux sources de données (voir [cette page](../usecase/configuring-the-data-sources.md)) :
 
-* La source de données Adobe Experience Platform intégrée, pour récupérer les informations de nos deux conditions (offre d’abonnement au programme de fidélité et date du dernier contact) ainsi que les informations de personnalisation du message.
-* Le système de réservation de l’hôtel, pour récupérer les informations de statut de la réservation.
+* La source de données Adobe Experience Platform intégrée, pour récupérer les informations de nos deux conditions (appartenance au programme de fidélité et date du dernier contact) ainsi que les informations de personnalisation du message.
+* Le système de réservation de l’hôtel, pour récupérer les informations sur le statut de la réservation.
 
 ## Prérequis {#prerequisites}
 
@@ -73,6 +74,6 @@ Adobe Campaign Standard est configuré pour envoyer des e-mails et des notific
 
 L’Experience Cloud ID est utilisé comme clé pour identifier le client dans le système de réservation de l’hôtel.
 
-Lorsque des clients sont détectés à proximité d’une balise, les événements sont envoyés à partir de leur téléphone mobile. Vous devez concevoir une application mobile pour envoyer les événements du téléphone mobile du client vers le kit de développement Mobile SDK.
+Lorsque des clients sont détectés à proximité d’une balise, les événements sont envoyés à partir de leur téléphone mobile. Vous devez concevoir une application mobile pour envoyer les événements du téléphone mobile du client ou de la cliente vers le Mobile SDK.
 
 Le champ personnalisé Loyalty member (Membre du programme de fidélité) a été ajouté dans XDM pour notre ID d’organisation spécifique.

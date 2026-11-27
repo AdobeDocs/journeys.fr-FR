@@ -1,7 +1,8 @@
 ---
 product: adobe campaign
 title: Mesures et dimensions
-description: En savoir plus sur les dimensions et les mesures disponibles pour Journey Orchestration
+description: En savoir plus sur les dimensions et les mesures disponibles pour Journey Orchestration
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: User
 level: Intermediate
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '1092'
+source-wordcount: '1093'
 ht-degree: 98%
 ---
 # Mesures et dimensions {#concept_rfj_wpt_52b}
@@ -68,7 +69,7 @@ Le tableau ci-dessous contient la liste des dimensions de diffusion utilisées d
 | **Nom de la diffusion** | Libellé et identifiant de la diffusion. |
 | **Appareil** | Appareil sur lequel l’email/le SMS/la notification push ont été ouverts/vus ou ont fait l’objet d’un clic. |
 | **Type de message** | Canal utilisé pour la diffusion, par exemple e-mail, SMS, notification push ou In-App. |
-| **Nom de l’application mobile** | Nom de l’application mobile. |
+| **Nom de l’application mobile** | Nom de l’application mobile |
 | **Plateforme** | Plateforme de l’appareil sur lequel le message a été ouvert/vu ou a fait l’objet d’un clic. |
 | **[!UICONTROL Plateforme push]** | Plateforme de l’appareil sur lequel la notification push a été ouverte (iOS ou Android, par exemple). |
 | **Domaine du destinataire** | Domaine utilisé pour ouvrir l’email. |
@@ -90,7 +91,7 @@ Le tableau ci-dessous contient la liste des mesures utilisées dans les différe
 | **Entrés** | Nombre total d’événements qui se sont produits pour démarrer une entrée individuelle dans le parcours. |
 | **Erreur** | Nombre total d’erreurs s’étant produites au cours d’un parcours, mais qui n’ont pas empêché sa réussite. |
 | **Erreurs dans les actions** | Nombre total d’erreurs s’étant produites pour les actions. |
-| **Erreurs dans un enrichissement** | Nombre total d’erreurs s’étant produites pour un enrichissement de données lors de l’appel d’une source de données/d’un groupe de champs. |
+| **Erreurs dans un enrichissement** | Nombre total d’erreurs survenues pour un enrichissement des données lors de l’appel d’une source de données ou d’un groupe de champs. |
 | **Erreurs dans les événements** | Nombre total d’erreurs s’étant produites pour les événements. |
 | **Taux d’erreur** | Nombre total d’erreurs s’étant produites dans un parcours par rapport au nombre total des occurrences du parcours. |
 | **Actions exécutées** | Nombre total d’actions exécutées pour un parcours. |
@@ -108,7 +109,7 @@ les rapports, leurs définitions et leurs formules.
 | Mesure | Définition |
 |--- |--- |
 | **Sur la liste bloquée** | Nombre de destinataires ayant déclaré un e-mail comme étant un spam ou un courrier indésirable. |
-| **Taux de placement sur la liste bloquée** | Nombre total de messages sur la liste bloquée par rapport aux messages envoyés. |
+| **Taux de placement sur la liste bloquée** | Nombre total de messages figurant sur la liste bloquée par rapport au nombre de messages envoyés. |
 | **Rebonds + erreurs** | Nombre total d’erreurs cumulées lors des diffusions et du traitement automatique des retours par rapport au nombre total de messages envoyés. |
 | **Taux de rebond + erreurs** | Nombre total de messages qui ont fait l’objet d’un rebond par rapport aux messages envoyés. |
 | **Cliquez sur** | Nombre de clics sur un contenu dans une diffusion. |
@@ -131,5 +132,5 @@ les rapports, leurs définitions et leurs formules.
 | **Taux de rebonds temporaires** | Nombre total de diffusions ayant échoué en raison d’erreurs temporaires par rapport aux messages envoyés. |
 | **Clics uniques** | Nombre de destinataires ayant cliqué sur un contenu dans une diffusion. |
 | **Ouvertures uniques** | Nombre de destinataires ayant ouvert la diffusion. |
-| **Désabonné** | Nombre de clics sur le lien de désabonnement. |
-| **Taux de désabonnement** | Nombre total de désabonnements par destinataire par rapport au nombre de messages délivrés. |
+| **Désabonné** | Nombre de clics sur le lien de désinscription. |
+| **Taux de désabonnement** | Nombre total de désinscriptions par destinataire par rapport au nombre de messages diffusés. |

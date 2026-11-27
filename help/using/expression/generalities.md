@@ -2,6 +2,7 @@
 product: adobe campaign
 title: Généralités
 description: Généralités relatives aux expressions avancées
+badge: label="Hérité" type="Informative"
 feature: Journeys
 role: Developer
 level: Experienced
@@ -18,9 +19,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 255cd6677e7c9ebff63ea9a1028a042c19e63ecc
+source-git-commit: 214d784f146c88c6a0ac4985ddfbf725a416a046
 workflow-type: tm+mt
-source-wordcount: '278'
+source-wordcount: '279'
 ht-degree: 100%
 ---
 # Généralités {#concept_rcy_qj5_dgb}
@@ -52,8 +53,8 @@ Les expressions sont évaluées de gauche à droite. L’associativité des opé
 Les règles de respect de la casse sont les suivantes :
 
 * Tous les opérateurs (et, ou, etc.) doivent être écrits en minuscules. Par exemple, _`<expression1>`and`<expression2>`_ est une expression valide, contrairement à l’expression _`<expression1>`AND`<expression2>`_.
-* Tous les noms de fonctions sont sensibles à la casse. Par exemple _inSegment()_ est valide, contrairement à la fonction _INSEGMENT()_.
-* Les références aux champs et les valeurs constantes respectent la casse : ces éléments ne sont pas intégrés au langage (par opposition aux opérateurs et aux fonctions), mais créés par l’utilisateur.
+* Tous les noms de fonctions respectent la casse. Par exemple _inSegment()_ est valide, contrairement à la fonction _INSEGMENT()_.
+* Les références de champs et les valeurs constantes respectent la casse : ce ne sont pas des éléments intégrés au langage, contrairement aux opérateurs et aux fonctions, mais des éléments définis par la personne qui utilise le langage.
 
 ## Type d’expression renvoyé{#section_gyc_435_53b}
 
